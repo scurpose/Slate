@@ -91,6 +91,7 @@ out = [
     "Separate runtime versions and architectures have their own rows.",
     "",
     "[Download Slate.exe](https://github.com/scurpose/Slate/releases/latest/download/Slate.exe) · "
+    "[Build an app list online](https://scurpose.github.io/Slate/#apps) · "
     "[How to install](../README.md#set-up-a-fresh-pc) · "
     "[Request an app](https://github.com/scurpose/Slate/issues/new?template=app-request.yml)",
     "",

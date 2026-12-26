@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/slate.svg" alt="Slate — Batch app installer for Windows" width="100%">
+  <a href="https://scurpose.github.io/Slate/"><img src="docs/images/slate.svg" alt="Slate — Batch app installer for Windows" width="100%"></a>
 </p>
 
 <p align="center">
@@ -16,8 +16,9 @@
 </p>
 
 <p align="center">
+  <a href="https://scurpose.github.io/Slate/"><strong>Website</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/scurpose/Slate/releases/latest">Latest release</a> &nbsp;·&nbsp;
-  <a href="docs/CATALOG.md">Browse the catalog</a> &nbsp;·&nbsp;
+  <a href="https://scurpose.github.io/Slate/#apps">Build an app list</a> &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="https://github.com/scurpose/Slate/issues/new?template=app-request.yml">Request an app</a>
 </p>
@@ -30,7 +31,7 @@
 2. Pick apps from **Essentials**, search the full catalog, or open **Runtimes** for DirectX, Visual C++ and .NET.
 3. Click **Install** to review your list in **Selected**. Uncheck anything you no longer need, then click **Install** there to start. You can keep browsing while the queue runs.
 
-**Reinstalling Windows again?** Press <kbd>Ctrl</kbd> + <kbd>S</kbd> before starting the queue. Save the small text file on a USB drive or another disk. On the next PC, press <kbd>Ctrl</kbd> + <kbd>O</kbd> to load it. Slate skips apps it already recognizes.
+**Planning a reinstall?** [Build a list in your browser](https://scurpose.github.io/Slate/#apps) and click **Save list**, or press <kbd>Ctrl</kbd> + <kbd>S</kbd> in Slate before starting the queue. Keep `Slate.txt` on a USB drive or another disk. On the new PC, press <kbd>Ctrl</kbd> + <kbd>O</kbd> in Slate to load it. Slate skips apps it already recognizes.
 
 ## What's in the catalog?
 
