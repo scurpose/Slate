@@ -1,0 +1,341 @@
+[Browsers]
+*Google Chrome|Google.Chrome|Google web browser|google.com
+*Firefox|Mozilla.Firefox|Mozilla web browser|firefox.com
+*Brave|Brave.Brave|Built-in ad blocking|brave.com
+Yandex Browser|Yandex.Browser|Yandex services|browser.yandex.ru
+Opera|Opera.Opera|Built-in messaging|opera.com
+Microsoft Edge|Microsoft.Edge|Microsoft web browser|microsoftedge.microsoft.com
+Vivaldi|Vivaldi.Vivaldi|Customizable tabs|vivaldi.com
+Mullvad Browser|MullvadVPN.MullvadBrowser|Private browsing|mullvad.net
+Tor Browser|TorProject.TorBrowser|Tor network|torproject.org
+Perplexity Comet|Perplexity.Comet|AI browser|perplexity.ai
+[Messaging]
+*Telegram|Telegram.TelegramDesktop|Chats and channels|telegram.org
+*Discord|Discord.Discord|Voice and text chat|discord.com
+*WhatsApp|store:9NKSQGP7F2NH|Calls and messaging|whatsapp.com
+Zoom|Zoom.Zoom|Video meetings|zoom.us
+*Signal|OpenWhisperSystems.Signal|Encrypted messaging|signal.org
+Viber|Rakuten.Viber|Calls and chat|viber.com
+AyuGram|RadolynLabs.AyuGramDesktop|Telegram client|ayugram
+Microsoft Teams|Microsoft.Teams|Team meetings|teams.microsoft.com
+Thunderbird|Mozilla.Thunderbird|Email client|thunderbird.net
+Slack|SlackTechnologies.Slack|Team chat|slack.com
+Pidgin|Pidgin.Pidgin|Multiple chat protocols|pidgin.im
+Trillian|CeruleanStudios.Trillian|Instant messaging|trillian.im
+[VPN]
+Quattro App|web:https://quattro.app/|Quattro VPN|quattro
+Radmin VPN|Famatech.RadminVPN|Virtual network|radmin-vpn.com
+NekoBox|qr243vbi.NekoBox|Proxy client|nekobox
+WireGuard|WireGuard.WireGuard|VPN tunnels|wireguard.com
+OpenVPN Connect|OpenVPNTechnologies.OpenVPNConnect|VPN client|openvpn.net
+Proton VPN|Proton.ProtonVPN|VPN service|protonvpn.com
+Cloudflare WARP|Cloudflare.Warp|1.1.1.1 client|one.one.one.one
+Tailscale|Tailscale.Tailscale|Private network|tailscale.com
+ZeroTier One|ZeroTier.ZeroTierOne|Virtual network|zerotier.com
+Mullvad VPN|MullvadVPN.MullvadVPN|VPN client|mullvad.net
+[Archives & disks]
+*7-Zip|7zip.7zip|File archiver|7-zip.org
+WinRAR|RARLab.WinRAR|RAR and ZIP archives|win-rar.com
+PeaZip|Giorgiotani.Peazip|File archiver|peazip.github.io
+NanaZip|M2Team.NanaZip|Windows file archiver|nanazip
+Bandizip|Bandisoft.Bandizip|File archiver|bandisoft.com
+AOMEI Backupper|AOMEI.Backupper.Standard|System backups|aomeitech.com
+AOMEI Partition|AOMEI.PartitionAssistant|Disk partitions|diskpart.com
+WinDirStat|WinDirStat.WinDirStat|Disk space map|windirstat.net
+FastCopy|FastCopy.FastCopy|File copying|fastcopy.jp
+ImgBurn|LIGHTNINGUK.ImgBurn|Burn disk images|imgburn.com
+TeraCopy|CodeSector.TeraCopy|File copying|codesector.com
+CDBurnerXP|web:https://cdburnerxp.se/en/download|Disc burning|cdburnerxp.se
+InfraRecorder|ChristianKindahl.InfraRecorder|Burn CDs and DVDs|infrarecorder.org
+TreeSize Free|JAMSoftware.TreeSize.Free|Disk usage|jam-software.com
+balenaEtcher|Balena.Etcher|Write USB images|etcher.balena.io
+[System]
+*Everything|voidtools.Everything|File search|voidtools.com
+*PowerToys|Microsoft.PowerToys|Windows utilities|learn.microsoft.com
+Revo Uninstaller|RevoUninstaller.RevoUninstaller|App removal|revouninstaller.com
+WizTree|AntibodySoftware.WizTree|Storage usage|diskanalyzer.com
+*Rufus|Rufus.Rufus|Bootable USB drives|rufus.ie
+Ventoy|Ventoy.Ventoy|Multi-ISO USB drives|ventoy.net
+Windhawk|RamenSoftware.Windhawk|Windows mods|windhawk.net
+TranslucentTB|CharlesMilette.TranslucentTB|Transparent taskbar|translucenttb.github.io
+Wintoys|store:9P8LTPGCBZXD|Windows customization|wintoys
+FluentFlyout|store:9N45NSM4TNBP|Volume controls|fluentflyout
+frame-rust|gh:aliumutidiz/frame-rust/*-win64-portable.zip|Live wallpapers|framerust
+BatteryHub|DORON177.BatteryHub|Device batteries|batteryhub
+BleachBit|BleachBit.BleachBit|File cleanup|bleachbit.org
+WinRust|gh:HuhDept/WinRust/WinRust.exe|File explorer|winrust
+Total Commander|Ghisler.TotalCommander|File manager|ghisler.com
+WinMerge|WinMerge.WinMerge|File comparison|winmerge.org
+NVDA|NVAccess.NVDA|Screen reader|nvaccess.org
+Launchy|CodeJelly.Launchy|App launcher|launchy.net
+Glary Utilities|Glarysoft.GlaryUtilities|PC maintenance|glarysoft.com
+Open-Shell|Open-Shell.Open-Shell-Menu|Classic Start menu|open-shell
+CCleaner|Piriform.CCleaner|System cleanup|ccleaner.com
+VirtualBox|Oracle.VirtualBox|Virtual machines|virtualbox.org
+[Media]
+*VLC|VideoLAN.VLC|Video and music|videolan.org
+*Spotify|Spotify.Spotify|Music streaming|spotify.com
+Yandex Music|Yandex.Music|Music and podcasts|music.yandex.ru
+AIMP|AIMP.AIMP|Audio player|aimp.ru
+PotPlayer|Daum.PotPlayer|Video player|potplayer.daum.net
+K-Lite Standard|CodecGuide.K-LiteCodecPack.Standard|Codecs and MPC-HC|codecguide.com
+iTunes|Apple.iTunes|Apple media library|apple.com
+FFmpeg|Gyan.FFmpeg|Media processing|ffmpeg.org
+yt-dlp|yt-dlp.yt-dlp|Video downloads|yt-dlp
+yt-dlp FFmpeg|yt-dlp.FFmpeg|Build for yt-dlp|ffmpeg.org
+HandBrake|HandBrake.HandBrake|Video converter|handbrake.fr
+*Audacity|Audacity.Audacity|Audio editor|audacityteam.org
+Spotifast|gh:crmne/spotifast/*-x86_64-pc-windows-msvc.msi|Spotify client|spotifast
+foobar2000|PeterPawlowski.foobar2000|Audio player|foobar2000.org
+mpv.net|mpv.net|Video player|mpv.io
+Winamp|Winamp.Winamp|Audio player|winamp.com
+MusicBee|store:9P4CLT2RJ1RS|Music library|getmusicbee.com
+CCCP|web:https://ninite.com/cccp/|2015 archive · Ninite|cccp
+LAV Filters|Nevcairiel.LAVFilters|Audio and video filters|lav
+MediaMonkey|VentisMedia.MediaMonkey.2024|Media library|mediamonkey.com
+[Graphics & video]
+Blender|BlenderFoundation.Blender|3D and animation|blender.org
+Figma|Figma.Figma|Interface design|figma.com
+CapCut|ByteDance.CapCut|Video editing|capcut.com
+*OBS Studio|OBSProject.OBSStudio|Recording and streaming|obsproject.com
+*ShareX|ShareX.ShareX|Screen capture|getsharex.com
+Lightshot|Skillbrains.Lightshot|Screenshots|prnt.sc
+*GIMP|GIMP.GIMP.3|Photo editing|gimp.org
+Krita|KDE.Krita|Digital painting|krita.org
+Inkscape|Inkscape.Inkscape|Vector graphics|inkscape.org
+Paint.NET|dotPDN.PaintDotNet|Image editor|getpaint.net
+IrfanView|IrfanSkiljan.IrfanView|Photo viewer|irfanview.com
+Kdenlive|KDE.Kdenlive|Video editing|kdenlive.org
+XnView MP|XnSoft.XnViewMP|Photo organizer|xnview.com
+FastStone Viewer|FastStone.Viewer|Image viewer|faststone.org
+Shotcut|Meltytech.Shotcut|Video editing|shotcut.org
+Greenshot|Greenshot.Greenshot|Screen capture|getgreenshot.org
+[Office & study]
+Microsoft 365|Microsoft.Office|Business productivity|office.com
+*LibreOffice|TheDocumentFoundation.LibreOffice|Free office suite|libreoffice.org
+ONLYOFFICE|ONLYOFFICE.DesktopEditors|Documents and sheets|onlyoffice.com
+Acrobat Reader|Adobe.Acrobat.Reader.64-bit|PDF reader|adobe.com
+*SumatraPDF|SumatraPDF.SumatraPDF|PDF and e-books|sumatrapdfreader.org
+Obsidian|Obsidian.Obsidian|Personal knowledge base|obsidian.md
+Notion|Notion.Notion|Notes and projects|notion.so
+GNU Octave|GNU.Octave|Numerical computing|octave.org
+SMath Studio|SMath.SMathStudio|Math worksheets|smath
+GeoGebra|GeoGebra.Classic|Geometry and algebra|geogebra.org
+Office LTSC|web:https://admin.microsoft.com/|Organization license|office.com
+Visio LTSC|web:https://admin.microsoft.com/#/subscriptions/vlnew|Organization license|microsoft.com
+Foxit Reader|Foxit.FoxitReader|PDF reader|foxit.com
+Okular|KDE.Okular|PDF and DjVu|okular.kde.org
+Evernote|Evernote.Evernote|Notes|evernote.com
+Google Earth Pro|Google.EarthPro|Maps and globe|earth.google.com
+Grammarly|Grammarly.Grammarly|Writing assistant|grammarly.com
+PDF-XChange Editor|TrackerSoftware.PDF-XChangeEditor|PDF editor|pdf-xchange.com
+CutePDF Writer|AcroSoftware.CutePDFWriter|Print to PDF|cutepdf.com
+PDF24 Creator|geeksoftwareGmbH.PDF24Creator|PDF tools|pdf24.org
+Ghostscript|web:https://ghostscript.com/releases/gsdnld.html|PostScript and PDF|ghostscript.com
+OpenOffice|Apache.OpenOffice|Office suite|openoffice.org
+draw.io|JGraph.Draw|Flowcharts|draw.io
+MiKTeX|MiKTeX.MiKTeX|LaTeX typesetting|miktex.org
+[Games]
+*Steam|Valve.Steam|Game store|steampowered.com
+Epic Games|EpicGames.EpicGamesLauncher|Game launcher|epicgames.com
+Rockstar Games|RockstarGames.Launcher|Game launcher|rockstargames.com
+Ubisoft Connect|Ubisoft.Connect|Ubisoft library|ubisoft.com
+EA app|ElectronicArts.EADesktop|EA games|ea.com
+GOG Galaxy|GOG.Galaxy|GOG library|gog.com
+Roblox|Roblox.Roblox|Gaming platform|roblox.com
+Roblox Studio|Roblox.RobloxStudio|Game creation|create.roblox.com
+CurseForge|Overwolf.CurseForge|Mod manager|curseforge.com
+Hydra Launcher|HydraLauncher.Hydra|Game library|hydralauncher.gg
+ReShade|Reshade.Setup.AddonsSupport|Shader effects|reshade.me
+PS Accessories|PlayStation.PlayStationAccessories|DualSense settings|playstation.com
+Dota 2|web:https://store.steampowered.com/app/570/|Steam page|dota2.com
+Fortnite|web:https://store.epicgames.com/p/fortnite|Epic Games page|fortnite.com
+Soundpad|web:https://store.steampowered.com/app/629520/|Soundboard|leppsoft.com
+BrownDust2|web:https://www.browndust2.com/|Role-playing game|browndust2.com
+LDPlayer|web:https://www.ldplayer.net/|Android emulator|ldplayer.net
+Majestic Launcher|url:https://cdn.majestic-files.net/launcher/cis/MajesticLauncherSetup.exe|GTA V servers|majestic-rp.ru
+OpenIV|web:https://openiv.com/|GTA asset editor|openiv.com
+DS4Windows|local:DS4Windows|Gamepad profiles|ds4
+ArchiveFix|local:ArchiveFix-for-GTA-main|GTA archives|archivefix
+ExLoader|local:exloader|Local folder|exloader
+SIH App|web:https://steaminventoryhelper.com/|Steam inventory|steaminventoryhelper.com
+Legacy Launcher|web:https://llaun.ch/|Minecraft launcher|llaun.ch
+[Network]
+Proxifier|VentoByte.Proxifier|Proxy rules|proxifier.com
+WinSCP|WinSCP.WinSCP|SFTP transfers|winscp.net
+AnyDesk|AnyDesk.AnyDesk|Remote access|anydesk.com
+RustDesk|gh:rustdesk/rustdesk/rustdesk-*-x86_64.msi|Remote desktop|rustdesk.com
+Sideloadly|iOSGods.Sideloadly|iOS apps|sideloadly.io
+TeamViewer|TeamViewer.TeamViewer|Remote support|teamviewer.com
+PuTTY|PuTTY.PuTTY|SSH client|putty.org
+Wireshark|WiresharkFoundation.Wireshark|Traffic analysis|wireshark.org
+Windows App|Microsoft.WindowsApp|Remote desktop|windowsapp
+TightVNC|GlavSoft.TightVNC|Remote access|tightvnc.com
+UltraVNC|uvncbvba.UltraVNC|Remote access|uvnc.com
+Advanced IP Scanner|Famatech.AdvancedIPScanner|LAN devices|advanced-ip-scanner.com
+Parsec|Parsec.Parsec|Remote control|parsec.app
+FileZilla Client|web:https://filezilla-project.org/download.php?type=client|File transfers|filezilla-project.org
+Cyberduck|Iterate.Cyberduck|FTP and cloud client|cyberduck.io
+[Files & cloud]
+qBittorrent|qBittorrent.qBittorrent|BitTorrent client|qbittorrent.org
+Google Drive|Google.GoogleDrive|Cloud drive|drive.google.com
+Yandex Disk|Yandex.Disk|Cloud drive|disk.yandex.ru
+Dropbox|Dropbox.Dropbox|File sync|dropbox.com
+*OneDrive|Microsoft.OneDrive|Microsoft cloud storage|onedrive.live.com
+MEGA|Mega.MEGASync|File sync|mega.io
+Proton Drive|Proton.ProtonDrive|Cloud drive|proton.me
+iCloud|Apple.iCloud|Apple cloud storage|icloud.com
+Syncthing|Syncthing.Syncthing|Device-to-device sync|syncthing.net
+Transmission|Transmission.Transmission|BitTorrent client|transmissionbt.com
+JDownloader|AppWork.JDownloader|Download manager|jdownloader.org
+Free Download Manager|SoftDeluxe.FreeDownloadManager|Download manager|freedownloadmanager.org
+SugarSync|web:https://www.sugarsync.com/downloads/|Cloud storage|sugarsync.com
+[Diagnostics]
+*CrystalDiskInfo|CrystalDewWorld.CrystalDiskInfo|Drive health|crystalmark.info
+CrystalDiskMark|CrystalDewWorld.CrystalDiskMark|Disk benchmarks|crystalmark.info
+MSI Afterburner|Guru3D.Afterburner|GPU tuning|afterburner
+CPU-Z|CPUID.CPU-Z|CPU and memory|cpuz
+GPU-Z|TechPowerUp.GPU-Z|GPU details|gpuz
+HWiNFO|REALiX.HWiNFO|Hardware sensors|hwinfo.com
+FurMark 2|Geeks3D.FurMark.2|GPU stress test|furmark
+OCCT|OCBase.OCCT.Personal|Stability testing|ocbase.com
+BlueScreenView|NirSoft.BlueScreenView|Crash analysis|nirsoft.net
+TestMem5|gh:CoolCmd/TestMem5/TestMem5.7z|Memory test|testmem
+ZenTimings|gh:irusanov/ZenTimings/ZenTimings*.zip|AMD memory timings|zen
+vibranceGUI|url:https://vibrancegui.com/files/vibranceGUI.zip|Game color settings|vibrancegui.com
+NVIDIA App|store:XP8CLZL93F5Z4P|Drivers and settings|nvidia.com
+RK Keyboard|web:https://rkgamingstore.com/pages/software|RK keyboard support|rkgamingstore.com
+ATK HUB|web:https://desktop.atk.store/|ATK devices|atk.store
+Core Temp|ALCPU.CoreTemp|CPU temperature|alcpu.com
+HWMonitor|CPUID.HWMonitor|Sensor readings|hwmonitor
+Fan Control|Rem0o.FanControl|Fan controls|getfancontrol.com
+[Development]
+*VS Code|Microsoft.VisualStudioCode|Code editor|code.visualstudio.com
+Cursor|Anysphere.Cursor|AI code editor|cursor.com
+*Notepad++|Notepad++.Notepad++|Text editor|notepad-plus-plus.org
+*Git|Git.Git|Version control|git-scm.com
+GitHub Desktop|GitHub.GitHubDesktop|Graphical Git client|desktop.github.com
+Node.js LTS|OpenJS.NodeJS.LTS|Long-term support|nodejs.org
+Python 3.15|Python.Python.3.15|Python interpreter|python.org
+Python 3.12|Python.Python.3.12|Compatibility|python.org
+uv|astral-sh.uv|Python packages|astral.sh
+Deno|DenoLand.Deno|TypeScript runtime|deno.com
+MSYS2|MSYS2.MSYS2|Build environment|msys2.org
+.NET SDK 8|Microsoft.DotNet.SDK.8|.NET development|dotnet
+Rustup|Rustlang.Rustup|Rust toolchain|rust-lang.org
+Docker Desktop|Docker.DockerDesktop|Containers|docker.com
+Windows Terminal|Microsoft.WindowsTerminal|Microsoft terminal|terminal
+PyCharm|JetBrains.PyCharm|Python IDE|jetbrains.com
+Sublime Text|SublimeHQ.SublimeText.4|Code editor|sublimetext.com
+Visual Studio 2022|Microsoft.VisualStudio.2022.Community|Community|visualstudio.microsoft.com
+Node.js 22|OpenJS.NodeJS.22|JavaScript 22|nodejs.org
+Node.js 24|OpenJS.NodeJS.24|JavaScript 24|nodejs.org
+Eclipse IDE|EclipseFoundation.Eclipse.Java|Java development|eclipse.org
+R|RProject.R|Statistics|r-project.org
+Arduino IDE 2|ArduinoSA.IDE.stable|Microcontrollers|arduino.cc
+Unity Hub|Unity.UnityHub|Unity projects|unity.com
+Python 2.7|web:https://www.python.org/downloads/release/python-2718/|Legacy code|python.org
+Python 3.15 x86|Python.Python.3.15@x86|32-bit version|python.org
+[AI]
+ChatGPT|OpenAI.ChatGPT|OpenAI assistant|chatgpt.com
+Claude|Anthropic.Claude|Anthropic assistant|claude.ai
+Ollama|Ollama.Ollama|Local models|ollama.com
+Codex CLI|OpenAI.Codex|Terminal agent|openai.com
+Claude Code|Anthropic.ClaudeCode|Terminal agent|claude.ai
+Cherry Studio|kangfenmao.CherryStudio|AI chat client|cherry-ai.com
+Antigravity|Google.Antigravity|AI development|antigravity.google
+OpenCode|Anomaly.OpenCode|Coding agent|opencode.ai
+LM Studio|ElementLabs.LMStudio|Local models|lmstudio.ai
+Codex|web:https://openai.com/codex/|OpenAI desktop app|openai.com
+Microsoft Copilot|Microsoft.Copilot|Microsoft assistant|copilot.microsoft.com
+[Security]
+*Bitwarden|Bitwarden.Bitwarden|Password manager|bitwarden.com
+KeePassXC|KeePassXCTeam.KeePassXC|Local password vault|keepassxc.org
+1Password|AgileBits.1Password|Password manager|1password.com
+Malwarebytes|Malwarebytes.Malwarebytes|Malware scanner|malwarebytes.com
+VeraCrypt|IDRIX.VeraCrypt|Disk encryption|veracrypt.fr
+Cryptomator|Cryptomator.Cryptomator|Cloud file encryption|cryptomator.org
+Avast Free|store:XPDNZJFNCR1B07|Antivirus|avast.com
+AVG AntiVirus Free|store:XP8BX2DWV7TF50|Antivirus|avg.com
+Spybot 2|web:https://www.safer-networking.org/products/spybot-free-edition/|Spyware scanner|safer-networking.org
+Avira Free|web:https://www.avira.com/en/free-antivirus-windows|Antivirus|avira.com
+SUPERAntiSpyware|SUPERAntiSpyware.SUPERAntiSpyware|Spyware protection|superantispyware.com
+KeePass 2|DominikReichl.KeePass|Password database|keepass.info
+[3D printing]
+Bambu Studio|Bambulab.Bambustudio|Bambu Lab slicer|bambulab.com
+UltiMaker Cura|Ultimaker.Cura|3D print slicer|ultimaker.com
+FreeCAD|FreeCAD.FreeCAD|Parametric CAD|freecad.org
+PrusaSlicer|Prusa3D.PrusaSlicer|Model preparation|prusa3d.com
+OrcaSlicer|SoftFever.OrcaSlicer|FDM slicer|orcaslicer.com
+[Components]
+DirectX|Microsoft.DirectX|D3DX, XAudio and XInput|directx
+WebView2|Microsoft.EdgeWebView2Runtime|Edge web runtime|microsoftedge.microsoft.com
+XNA 4|Microsoft.XNARedist|Game libraries|xna
+OpenAL|CreativeTechnology.OpenAL|Game audio|openal
+PhysX|Nvidia.PhysX|Game physics|nvidia.com
+ViGEmBus|ViGEm.ViGEmBus|Gamepad driver|vigem
+PawnIO|namazso.PawnIO|Sensor driver|pawnio.eu
+GameInput|Microsoft.GameInput|Game input|gameinput
+VSTO Runtime|Microsoft.VSTOR|Office add-ins|vsto
+[.NET]
+.NET Framework 3.5|web:https://learn.microsoft.com/ru-ru/dotnet/framework/install/dotnet-35-windows|Windows feature|dotnet
+.NET Framework 4.8.1|Microsoft.DotNet.Framework.Runtime|.NET Framework runtime|dotnet
+.NET Desktop 11 x64|Microsoft.DotNet.DesktopRuntime.11|Application runtime|dotnet
+.NET Desktop 11 x86|Microsoft.DotNet.DesktopRuntime.11@x86|Application runtime|dotnet
+.NET Desktop 10 x64|Microsoft.DotNet.DesktopRuntime.10|Application runtime|dotnet
+.NET Desktop 10 x86|Microsoft.DotNet.DesktopRuntime.10@x86|Application runtime|dotnet
+.NET Desktop 9 x64|Microsoft.DotNet.DesktopRuntime.9|Legacy apps|dotnet
+.NET Desktop 9 x86|Microsoft.DotNet.DesktopRuntime.9@x86|Legacy apps|dotnet
+.NET Desktop 8 x64|Microsoft.DotNet.DesktopRuntime.8|Legacy apps|dotnet
+.NET Desktop 8 x86|Microsoft.DotNet.DesktopRuntime.8@x86|Legacy apps|dotnet
+.NET Desktop 7 x64|Microsoft.DotNet.DesktopRuntime.7|Legacy apps|dotnet
+.NET Desktop 7 x86|Microsoft.DotNet.DesktopRuntime.7@x86|Legacy apps|dotnet
+.NET Desktop 6 x64|Microsoft.DotNet.DesktopRuntime.6|Legacy apps|dotnet
+.NET Desktop 6 x86|Microsoft.DotNet.DesktopRuntime.6@x86|Legacy apps|dotnet
+.NET Desktop 5 x64|Microsoft.DotNet.DesktopRuntime.5|Legacy apps|dotnet
+.NET Desktop 5 x86|Microsoft.DotNet.DesktopRuntime.5@x86|Legacy apps|dotnet
+.NET Desktop 3.1 x64|Microsoft.DotNet.DesktopRuntime.3_1|Legacy apps|dotnet
+.NET Desktop 3.1 x86|Microsoft.DotNet.DesktopRuntime.3_1@x86|Legacy apps|dotnet
+ASP.NET Core 11 x64|Microsoft.DotNet.AspNetCore.11|Application runtime|dotnet
+ASP.NET Core 11 x86|Microsoft.DotNet.AspNetCore.11@x86|Application runtime|dotnet
+ASP.NET Core 10 x64|Microsoft.DotNet.AspNetCore.10|Application runtime|dotnet
+ASP.NET Core 10 x86|Microsoft.DotNet.AspNetCore.10@x86|Application runtime|dotnet
+ASP.NET Core 9 x64|Microsoft.DotNet.AspNetCore.9|Legacy apps|dotnet
+ASP.NET Core 9 x86|Microsoft.DotNet.AspNetCore.9@x86|Legacy apps|dotnet
+ASP.NET Core 8 x64|Microsoft.DotNet.AspNetCore.8|Legacy apps|dotnet
+ASP.NET Core 8 x86|Microsoft.DotNet.AspNetCore.8@x86|Legacy apps|dotnet
+[Visual C++]
+VC++ 2015+ x64|Microsoft.VCRedist.2015+.x64|v14 · 2015–2026|vcredist
+VC++ 2015+ x86|Microsoft.VCRedist.2015+.x86|v14 · 2015–2026|vcredist
+VC++ 2013 x64|Microsoft.VCRedist.2013.x64|Legacy apps|vcredist
+VC++ 2013 x86|Microsoft.VCRedist.2013.x86|Legacy apps|vcredist
+VC++ 2012 x64|Microsoft.VCRedist.2012.x64|Legacy apps|vcredist
+VC++ 2012 x86|Microsoft.VCRedist.2012.x86|Legacy apps|vcredist
+VC++ 2010 x64|Microsoft.VCRedist.2010.x64|Legacy apps|vcredist
+VC++ 2010 x86|Microsoft.VCRedist.2010.x86|Legacy apps|vcredist
+VC++ 2008 x64|Microsoft.VCRedist.2008.x64|Legacy apps|vcredist
+VC++ 2008 x86|Microsoft.VCRedist.2008.x86|Legacy apps|vcredist
+VC++ 2005 x64|Microsoft.VCRedist.2005.x64|Legacy apps|vcredist
+VC++ 2005 x86|Microsoft.VCRedist.2005.x86|Legacy apps|vcredist
+[Java]
+Java 8|Oracle.JavaRuntimeEnvironment|Oracle runtime|java.com
+Temurin JRE 8|EclipseAdoptium.Temurin.8.JRE|x64 · Java runtime|adoptium.net
+Temurin JRE 8|url:https://api.adoptium.net/v3/binary/latest/8/ga/windows/x32/jre/hotspot/normal/eclipse|x86 · Java runtime|adoptium.net
+Temurin JRE 11|EclipseAdoptium.Temurin.11.JRE|x64 · Java runtime|adoptium.net
+Temurin JRE 17|EclipseAdoptium.Temurin.17.JRE|x64 · Java runtime|adoptium.net
+Temurin JRE 21|EclipseAdoptium.Temurin.21.JRE|x64 · Java runtime|adoptium.net
+Temurin JRE 25|EclipseAdoptium.Temurin.25.JRE|x64 · Java runtime|adoptium.net
+Temurin JDK 8|EclipseAdoptium.Temurin.8.JDK|x64 · Java development|adoptium.net
+Temurin JDK 8|url:https://api.adoptium.net/v3/binary/latest/8/ga/windows/x32/jdk/hotspot/normal/eclipse|x86 · Java development|adoptium.net
+Temurin JDK 11|EclipseAdoptium.Temurin.11.JDK|x64 · Java development|adoptium.net
+Temurin JDK 17|EclipseAdoptium.Temurin.17.JDK|x64 · Java development|adoptium.net
+Temurin JDK 21|EclipseAdoptium.Temurin.21.JDK|x64 · Java development|adoptium.net
+Temurin JDK 25|EclipseAdoptium.Temurin.25.JDK|x64 · Java development|adoptium.net
+Corretto JRE 8|Amazon.Corretto.8.JRE|x64 · Java runtime|aws.amazon.com
+Corretto JRE 8|Amazon.Corretto.8.JRE@x86|x86 · Java runtime|aws.amazon.com
+Corretto JDK 8|Amazon.Corretto.8.JDK|x64 · Java development|aws.amazon.com
+Corretto JDK 8|Amazon.Corretto.8.JDK@x86|x86 · Java development|aws.amazon.com
+Corretto JDK 11|Amazon.Corretto.11.JDK|x64 · Java development|aws.amazon.com
+Corretto JDK 17|Amazon.Corretto.17.JDK|x64 · Java development|aws.amazon.com
+Corretto JDK 21|Amazon.Corretto.21.JDK|x64 · Java development|aws.amazon.com
+Corretto JDK 25|Amazon.Corretto.25.JDK|x64 · Java development|aws.amazon.com

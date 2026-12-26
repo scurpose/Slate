@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="48" viewBox="0 0 250 48" fill="none" role="img" aria-label="Download Slate.exe">
+  <rect width="250" height="48" rx="10" fill="#81e5bd"/>
+  <path d="M32 14v14m-6-6 6 6 6-6m-15 6v3a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-3" stroke="#0b2119" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="30.5" text-anchor="middle" fill="#0b2119" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600">Download Slate.exe</text>
+</svg>

@@ -1,0 +1,29 @@
+name: Request an app
+description: Suggest a Windows app or runtime for the Slate catalog.
+title: "[App] "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: App name
+      placeholder: Example App
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: Link to the publisher, Microsoft Store listing, or official GitHub releases page.
+      placeholder: https://github.com/owner/project/releases
+    validations:
+      required: true
+  - type: input
+    id: winget
+    attributes:
+      label: WinGet package ID
+      placeholder: Publisher.Application
+  - type: textarea
+    id: context
+    attributes:
+      label: What is the app for?
+      description: Suggest a category and mention any specific version or architecture you need.

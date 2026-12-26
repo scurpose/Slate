@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="236" viewBox="0 0 1180 236" fill="none" role="img" aria-label="Slate. Batch app installer for Windows.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1180" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b0c0e"/><stop offset=".62" stop-color="#101417"/><stop offset="1" stop-color="#112820"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="660" y1="0" x2="1180" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72e6bb" stop-opacity="0"/><stop offset="1" stop-color="#72e6bb" stop-opacity=".12"/>
+    </linearGradient>
+    <clipPath id="edge"><rect x="1" y="1" width="1178" height="234" rx="22"/></clipPath>
+    <g id="checked">
+      <rect width="25" height="25" rx="6" fill="#81e5bd"/>
+      <path d="m6.8 12.7 4 4.1 7.8-8.5" stroke="#0b241b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g clip-path="url(#edge)">
+    <path fill="url(#bg)" d="M0 0h1180v236H0z"/>
+    <path fill="url(#fade)" d="M655 236 746 0h79l-91 236zm124 0L870 0h79l-91 236zm124 0L994 0h79l-91 236zm124 0 91-236h79l-91 236z"/>
+    <g transform="translate(56 54)">
+      <path fill="#81e5bd" d="M0 62 24 0h18L18 62zm28 0L52 0h18L46 62zm28 0L80 0h18L74 62z"/>
+      <text x="117" y="61" fill="#fafbfb" font-family="Segoe UI,Arial,sans-serif" font-size="84" font-weight="700" letter-spacing="-3">Slate</text>
+      <text x="2" y="126" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="400" fill="#d5dcdf">Batch app installer for Windows</text>
+    </g>
+    <g stroke-width="1.5">
+      <rect x="770" y="24" width="315" height="54" rx="13" fill="#172e28" stroke="#38594b"/>
+      <circle cx="802" cy="51" r="13" fill="#81e5bd" fill-opacity=".16"/>
+      <path d="M792 51h20m-10-10c-6 5-6 15 0 20 6-5 6-15 0-20z" stroke="#81e5bd"/>
+      <circle cx="802" cy="51" r="10" stroke="#81e5bd"/>
+      <rect x="831" y="44" width="106" height="6" rx="3" fill="#c0d8cd"/>
+      <rect x="831" y="56" width="73" height="4" rx="2" fill="#688b7b"/>
+      <use href="#checked" x="1041" y="38"/>
+      <rect x="805" y="91" width="315" height="54" rx="13" fill="#1c3730" stroke="#50856f"/>
+      <path d="M830 108h14a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-9l-7 5v-5a4 4 0 0 1-2-4v-10a4 4 0 0 1 4-4z" stroke="#81e5bd" stroke-linejoin="round"/>
+      <path d="M831 115h12m-12 5h7" stroke="#81e5bd" stroke-linecap="round"/>
+      <rect x="866" y="111" width="82" height="6" rx="3" fill="#d6eee3"/>
+      <rect x="866" y="123" width="124" height="4" rx="2" fill="#688b7b"/>
+      <use href="#checked" x="1076" y="105"/>
+      <rect x="770" y="158" width="315" height="54" rx="13" fill="#171b1f" stroke="#363d41"/>
+      <path d="m797 178-7 7 7 7m10-14 7 7-7 7m-2-17-6 20" stroke="#a6b1bb" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="831" y="178" width="131" height="6" rx="3" fill="#a3aeb6"/>
+      <rect x="831" y="190" width="79" height="4" rx="2" fill="#535d67"/>
+      <rect x="1041" y="173" width="25" height="25" rx="6" stroke="#69767e"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1178" height="234" rx="22" stroke="#26302e"/>
+</svg>

@@ -1,0 +1,35 @@
+name: Report a bug
+description: Report a problem with Slate, a package source or an installation.
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Slate version
+      description: Check the bottom of the sidebar.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 x64
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Affected app or runtime
+      description: Include the package ID from the right-click menu if available.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you select, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message or code
+      description: Remove usernames, personal file paths, credentials and other private information before posting.

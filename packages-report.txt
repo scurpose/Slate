@@ -1,0 +1,287 @@
+﻿WinGet package metadata checked on 2026-12-26 for Windows x64. No installations were performed.
+Application | Package ID | Version reported by the source
+Google Chrome | Google.Chrome | 159.0.8154.113
+Firefox | Mozilla.Firefox | 162.0.2
+Brave | Brave.Brave | 159.1.101.68
+Yandex Browser | Yandex.Browser | 26.12.1.2539
+Opera | Opera.Opera | 142.0.6098.63
+Microsoft Edge | Microsoft.Edge | 159.0.4402.70
+Vivaldi | Vivaldi.Vivaldi | 8.3.4191.64
+Mullvad Browser | MullvadVPN.MullvadBrowser | 16.0.4
+Tor Browser | TorProject.TorBrowser | 16.0.4
+Perplexity Comet | Perplexity.Comet | 159.0.8154.574
+Telegram | Telegram.TelegramDesktop | 7.5.4
+Discord | Discord.Discord | 1.0.9275
+WhatsApp | store:9NKSQGP7F2NH | Unknown
+Zoom | Zoom.Zoom | 7.3.55624
+Signal | OpenWhisperSystems.Signal | 8.39.3
+Viber | Rakuten.Viber | 29.11.0.0
+AyuGram | RadolynLabs.AyuGramDesktop | 7.2.9
+Microsoft Teams | Microsoft.Teams | 26334.1708.5530.6563
+Thunderbird | Mozilla.Thunderbird | 162.0
+Slack | SlackTechnologies.Slack | 4.53.304
+Pidgin | Pidgin.Pidgin | 2.14.14
+Trillian | CeruleanStudios.Trillian | 6.6.0.19
+Radmin VPN | Famatech.RadminVPN | 2.1.4952.2
+NekoBox | qr243vbi.NekoBox | 5.11.28.3
+WireGuard | WireGuard.WireGuard | 1.1.1
+OpenVPN Connect | OpenVPNTechnologies.OpenVPNConnect | 3.9.1
+Proton VPN | Proton.ProtonVPN | 5.1.10
+Cloudflare WARP | Cloudflare.Warp | 26.9.4083.0
+Tailscale | Tailscale.Tailscale | 1.106.6
+ZeroTier One | ZeroTier.ZeroTierOne | 1.16.2
+Mullvad VPN | MullvadVPN.MullvadVPN | 2026.6
+7-Zip | 7zip.7zip | 26.06
+WinRAR | RARLab.WinRAR | 7.30.0
+PeaZip | Giorgiotani.Peazip | 11.5.0
+NanaZip | M2Team.NanaZip | 7.0.1935.0
+Bandizip | Bandisoft.Bandizip | 8.03
+AOMEI Backupper | AOMEI.Backupper.Standard | 8.5.1
+AOMEI Partition | AOMEI.PartitionAssistant | 11.0.0
+WinDirStat | WinDirStat.WinDirStat | 2.9.3
+FastCopy | FastCopy.FastCopy | 5.12.1
+ImgBurn | LIGHTNINGUK.ImgBurn | 2.5.8.0
+TeraCopy | CodeSector.TeraCopy | 4.0.5
+InfraRecorder | ChristianKindahl.InfraRecorder | 0.53.00.00
+TreeSize Free | JAMSoftware.TreeSize.Free | 4.8.1.610
+balenaEtcher | Balena.Etcher | 2.1.12
+Everything | voidtools.Everything | 1.4.1.1032
+PowerToys | Microsoft.PowerToys | 0.103.3551
+Revo Uninstaller | RevoUninstaller.RevoUninstaller | 2.7.5
+WizTree | AntibodySoftware.WizTree | 4.35
+Rufus | Rufus.Rufus | 4.16
+Ventoy | Ventoy.Ventoy | 1.1.18
+Windhawk | RamenSoftware.Windhawk | 1.7.3
+TranslucentTB | CharlesMilette.TranslucentTB | 2026.4.0.0
+Wintoys | store:9P8LTPGCBZXD | Unknown
+FluentFlyout | store:9N45NSM4TNBP | Unknown
+BatteryHub | DORON177.BatteryHub | 2.1.4
+BleachBit | BleachBit.BleachBit | 6.0.6.633
+Total Commander | Ghisler.TotalCommander | 11.58.1
+WinMerge | WinMerge.WinMerge | 2.16.60.2
+NVDA | NVAccess.NVDA | 2026.3
+Launchy | CodeJelly.Launchy | 2.5.0
+Glary Utilities | Glarysoft.GlaryUtilities | 6.50.0.54
+Open-Shell | Open-Shell.Open-Shell-Menu | 4.4.198
+CCleaner | Piriform.CCleaner | 7.11.1522.1958
+VirtualBox | Oracle.VirtualBox | 7.2.24
+VLC | VideoLAN.VLC | 3.0.24
+Spotify | Spotify.Spotify | 1.3.14.3042.gfdd7fef95d9f
+Yandex Music | Yandex.Music | 5.133.2
+AIMP | AIMP.AIMP | 5.10.2418
+PotPlayer | Daum.PotPlayer | 26.10.21.0
+K-Lite Standard | CodecGuide.K-LiteCodecPack.Standard | 20.3.0
+iTunes | Apple.iTunes | 12.13.12.3
+FFmpeg | Gyan.FFmpeg | 9.1
+yt-dlp | yt-dlp.yt-dlp | 2026.12.12
+yt-dlp FFmpeg | yt-dlp.FFmpeg | N-129398-gbfce5ca571-20261129
+HandBrake | HandBrake.HandBrake | 1.12.0
+Audacity | Audacity.Audacity | 4.0.2.263060742
+foobar2000 | PeterPawlowski.foobar2000 | 2.26.5
+mpv.net | mpv.net | 7.1.2.0
+Winamp | Winamp.Winamp | 5.92.0.10042
+MusicBee | store:9P4CLT2RJ1RS | Unknown
+LAV Filters | Nevcairiel.LAVFilters | 0.83
+MediaMonkey | VentisMedia.MediaMonkey.2024 | 2024.2.2.3222
+Blender | BlenderFoundation.Blender | 5.3.1
+Figma | Figma.Figma | 126.13.7
+CapCut | ByteDance.CapCut | 10.1.0.4336
+OBS Studio | OBSProject.OBSStudio | 33.0.3
+ShareX | ShareX.ShareX | 22.5.0
+Lightshot | Skillbrains.Lightshot | 5.5.0.7
+GIMP | GIMP.GIMP.3 | 3.2.8.0
+Krita | KDE.Krita | 5.3.5.0
+Inkscape | Inkscape.Inkscape | 1.4.4
+Paint.NET | dotPDN.PaintDotNet | 5.2.1
+IrfanView | IrfanSkiljan.IrfanView | 4.76
+Kdenlive | KDE.Kdenlive | 26.12.0
+XnView MP | XnSoft.XnViewMP | 1.12.4.0
+FastStone Viewer | FastStone.Viewer | 8.5
+Shotcut | Meltytech.Shotcut | 26.11.15
+Greenshot | Greenshot.Greenshot | 1.3.328
+Microsoft 365 | Microsoft.Office | 16.0.20527.20150
+LibreOffice | TheDocumentFoundation.LibreOffice | 26.8.4.1
+ONLYOFFICE | ONLYOFFICE.DesktopEditors | 10.0.0
+Acrobat Reader | Adobe.Acrobat.Reader.64-bit | 26.003.22210
+SumatraPDF | SumatraPDF.SumatraPDF | 3.6.1
+Obsidian | Obsidian.Obsidian | 1.15.1
+Notion | Notion.Notion | 7.48.0
+GNU Octave | GNU.Octave | 11.3.0
+SMath Studio | SMath.SMathStudio | 1.5.0-9678
+GeoGebra | GeoGebra.Classic | 6.0.940
+Foxit Reader | Foxit.FoxitReader | 2026.2.2.39862
+Okular | KDE.Okular | 26.12.0
+Evernote | Evernote.Evernote | 11.48.3
+Google Earth Pro | Google.EarthPro | 7.3.7.1463
+Grammarly | Grammarly.Grammarly | 1.2.325.2024
+PDF-XChange Editor | TrackerSoftware.PDF-XChangeEditor | 11.1.2.0
+CutePDF Writer | AcroSoftware.CutePDFWriter | 4.0
+PDF24 Creator | geeksoftwareGmbH.PDF24Creator | 11.36.1
+OpenOffice | Apache.OpenOffice | 4.117.9818
+draw.io | JGraph.Draw | 33.0.9
+MiKTeX | MiKTeX.MiKTeX | 25.12
+Steam | Valve.Steam | 2.10.91.91
+Epic Games | EpicGames.EpicGamesLauncher | 1.3.210.0
+Rockstar Games | RockstarGames.Launcher | 1.0.111.3202
+Ubisoft Connect | Ubisoft.Connect | 175.4.0.13459
+EA app | ElectronicArts.EADesktop | 13.847.2.6362
+GOG Galaxy | GOG.Galaxy | 2.1.10.56
+Roblox | Roblox.Roblox | 0.747
+Roblox Studio | Roblox.RobloxStudio | 1.6.3.172
+CurseForge | Overwolf.CurseForge | 0.220.1-9343
+Hydra Launcher | HydraLauncher.Hydra | 4.4.3
+ReShade | Reshade.Setup.AddonsSupport | 6.9.1
+PS Accessories | PlayStation.PlayStationAccessories | 2.2.1.2
+Proxifier | VentoByte.Proxifier | 4.15
+WinSCP | WinSCP.WinSCP | 6.7.2
+AnyDesk | AnyDesk.AnyDesk | 9.8.6
+Sideloadly | iOSGods.Sideloadly | 0.60.0
+TeamViewer | TeamViewer.TeamViewer | 15.85.6
+PuTTY | PuTTY.PuTTY | 0.85.0.0
+Wireshark | WiresharkFoundation.Wireshark | 5.0.1
+Windows App | Microsoft.WindowsApp | 2.0.1750.0
+TightVNC | GlavSoft.TightVNC | 2.8.91
+UltraVNC | uvncbvba.UltraVNC | 1.8.3.2
+Advanced IP Scanner | Famatech.AdvancedIPScanner | 2.5.4594.1
+Parsec | Parsec.Parsec | 150.104.1.0
+Cyberduck | Iterate.Cyberduck | 9.7.0.46636
+qBittorrent | qBittorrent.qBittorrent | 5.3.2
+Google Drive | Google.GoogleDrive | 135.0.1.0
+Yandex Disk | Yandex.Disk | 3.2.53.5236
+Dropbox | Dropbox.Dropbox | 281.4.5455
+OneDrive | Microsoft.OneDrive | 26.218.1108.0006
+MEGA | Mega.MEGASync | 7.0.1.0
+Proton Drive | Proton.ProtonDrive | 3.2.0
+iCloud | Apple.iCloud | 7.21.0.23
+Syncthing | Syncthing.Syncthing | 2.2.0
+Transmission | Transmission.Transmission | 4.1.4
+JDownloader | AppWork.JDownloader | 2.0
+Free Download Manager | SoftDeluxe.FreeDownloadManager | 6.37.0.7199
+CrystalDiskInfo | CrystalDewWorld.CrystalDiskInfo | 9.9.6
+CrystalDiskMark | CrystalDewWorld.CrystalDiskMark | 9.0.4
+MSI Afterburner | Guru3D.Afterburner | 4.6.6
+CPU-Z | CPUID.CPU-Z | 3.02.1
+GPU-Z | TechPowerUp.GPU-Z | 2.72.0
+HWiNFO | REALiX.HWiNFO | 8.70
+FurMark 2 | Geeks3D.FurMark.2 | 2.10.2.0
+OCCT | OCBase.OCCT.Personal | 18.0.3.0
+BlueScreenView | NirSoft.BlueScreenView | 1.55
+NVIDIA App | store:XP8CLZL93F5Z4P | Unknown
+Core Temp | ALCPU.CoreTemp | 1.21.0
+HWMonitor | CPUID.HWMonitor | 1.68
+Fan Control | Rem0o.FanControl | 291
+VS Code | Microsoft.VisualStudioCode | 1.151.1
+Cursor | Anysphere.Cursor | 3.36.4
+Notepad++ | Notepad++.Notepad++ | 8.9.9.1
+Git | Git.Git | 2.56.1.2
+GitHub Desktop | GitHub.GitHubDesktop | 4.0.1
+Node.js LTS | OpenJS.NodeJS.LTS | 26.15.1
+Python 3.15 | Python.Python.3.15 | 3.15.3
+Python 3.12 | Python.Python.3.12 | 3.12.10
+uv | astral-sh.uv | 0.14.0
+Deno | DenoLand.Deno | 2.9.10
+MSYS2 | MSYS2.MSYS2 | 20261216
+.NET SDK 8 | Microsoft.DotNet.SDK.8 | 8.0.428
+Rustup | Rustlang.Rustup | 1.29.3
+Docker Desktop | Docker.DockerDesktop | 4.103.0
+Windows Terminal | Microsoft.WindowsTerminal | 1.25.3551.0
+PyCharm | JetBrains.PyCharm | 2026.3.2
+Sublime Text | SublimeHQ.SublimeText.4 | 4.0.0.421500
+Visual Studio 2022 | Microsoft.VisualStudio.2022.Community | 17.14.47
+Node.js 22 | OpenJS.NodeJS.22 | 22.24.0
+Node.js 24 | OpenJS.NodeJS.24 | 24.22.3
+Eclipse IDE | EclipseFoundation.Eclipse.Java | 2026-09
+R | RProject.R | 4.6.2
+Arduino IDE 2 | ArduinoSA.IDE.stable | 2.3.11
+Unity Hub | Unity.UnityHub | 4.0.4.65535
+Python 3.15 x86 | Python.Python.3.15@x86 | 3.15.3
+ChatGPT | OpenAI.ChatGPT | 26.1218.6710.0
+Claude | Anthropic.Claude | 19.39161.7
+Ollama | Ollama.Ollama | 0.40.26
+Codex CLI | OpenAI.Codex | 0.180.0
+Claude Code | Anthropic.ClaudeCode | 2.1.356
+Cherry Studio | kangfenmao.CherryStudio | 2.2.12
+Antigravity | Google.Antigravity | 2.43.1
+OpenCode | Anomaly.OpenCode | 2.6.7
+LM Studio | ElementLabs.LMStudio | 0.4.32+3
+Microsoft Copilot | Microsoft.Copilot | 159.0.4402.78
+Bitwarden | Bitwarden.Bitwarden | 2026.11.2
+KeePassXC | KeePassXCTeam.KeePassXC | 2.8.0
+1Password | AgileBits.1Password | 8.12.50.20
+Malwarebytes | Malwarebytes.Malwarebytes | 5.8.3.438
+VeraCrypt | IDRIX.VeraCrypt | 1.26.31
+Cryptomator | Cryptomator.Cryptomator | 1.20.0
+Avast Free | store:XPDNZJFNCR1B07 | 26.11.11250.3915
+AVG AntiVirus Free | store:XP8BX2DWV7TF50 | 26.1.10738.3403
+SUPERAntiSpyware | SUPERAntiSpyware.SUPERAntiSpyware | 27.0.0.1294
+KeePass 2 | DominikReichl.KeePass | 2.62.0
+Bambu Studio | Bambulab.Bambustudio | 02.09.02.65
+UltiMaker Cura | Ultimaker.Cura | 5.14.1
+FreeCAD | FreeCAD.FreeCAD | 26.3
+PrusaSlicer | Prusa3D.PrusaSlicer | 2.9.8
+OrcaSlicer | SoftFever.OrcaSlicer | 2.5.4
+DirectX | Microsoft.DirectX | 9.29.1974.0
+WebView2 | Microsoft.EdgeWebView2Runtime | 159.0.4402.72
+XNA 4 | Microsoft.XNARedist | 4.0.30901.0
+OpenAL | CreativeTechnology.OpenAL | 1.1
+PhysX | Nvidia.PhysX | 9.26.0703
+ViGEmBus | ViGEm.ViGEmBus | 1.22.0
+PawnIO | namazso.PawnIO | 2.2.0
+GameInput | Microsoft.GameInput | 4.1.327
+VSTO Runtime | Microsoft.VSTOR | 10.0.60917
+.NET Framework 4.8.1 | Microsoft.DotNet.Framework.Runtime | 4.8.1
+.NET Desktop 11 x64 | Microsoft.DotNet.DesktopRuntime.11 | 11.0.1
+.NET Desktop 11 x86 | Microsoft.DotNet.DesktopRuntime.11@x86 | 11.0.1
+.NET Desktop 10 x64 | Microsoft.DotNet.DesktopRuntime.10 | 10.0.16
+.NET Desktop 10 x86 | Microsoft.DotNet.DesktopRuntime.10@x86 | 10.0.16
+.NET Desktop 9 x64 | Microsoft.DotNet.DesktopRuntime.9 | 9.0.23
+.NET Desktop 9 x86 | Microsoft.DotNet.DesktopRuntime.9@x86 | 9.0.23
+.NET Desktop 8 x64 | Microsoft.DotNet.DesktopRuntime.8 | 8.0.34
+.NET Desktop 8 x86 | Microsoft.DotNet.DesktopRuntime.8@x86 | 8.0.34
+.NET Desktop 7 x64 | Microsoft.DotNet.DesktopRuntime.7 | 7.0.20
+.NET Desktop 7 x86 | Microsoft.DotNet.DesktopRuntime.7@x86 | 7.0.20
+.NET Desktop 6 x64 | Microsoft.DotNet.DesktopRuntime.6 | 6.0.36
+.NET Desktop 6 x86 | Microsoft.DotNet.DesktopRuntime.6@x86 | 6.0.36
+.NET Desktop 5 x64 | Microsoft.DotNet.DesktopRuntime.5 | 5.0.17
+.NET Desktop 5 x86 | Microsoft.DotNet.DesktopRuntime.5@x86 | 5.0.17
+.NET Desktop 3.1 x64 | Microsoft.DotNet.DesktopRuntime.3_1 | 3.1.32
+.NET Desktop 3.1 x86 | Microsoft.DotNet.DesktopRuntime.3_1@x86 | 3.1.32
+ASP.NET Core 11 x64 | Microsoft.DotNet.AspNetCore.11 | 11.0.1
+ASP.NET Core 11 x86 | Microsoft.DotNet.AspNetCore.11@x86 | 11.0.1
+ASP.NET Core 10 x64 | Microsoft.DotNet.AspNetCore.10 | 10.0.16
+ASP.NET Core 10 x86 | Microsoft.DotNet.AspNetCore.10@x86 | 10.0.16
+ASP.NET Core 9 x64 | Microsoft.DotNet.AspNetCore.9 | 9.0.23
+ASP.NET Core 9 x86 | Microsoft.DotNet.AspNetCore.9@x86 | 9.0.23
+ASP.NET Core 8 x64 | Microsoft.DotNet.AspNetCore.8 | 8.0.34
+ASP.NET Core 8 x86 | Microsoft.DotNet.AspNetCore.8@x86 | 8.0.34
+VC++ 2015+ x64 | Microsoft.VCRedist.2015+.x64 | 14.52.37029.0
+VC++ 2015+ x86 | Microsoft.VCRedist.2015+.x86 | 14.52.37029.0
+VC++ 2013 x64 | Microsoft.VCRedist.2013.x64 | 12.0.40664.0
+VC++ 2013 x86 | Microsoft.VCRedist.2013.x86 | 12.0.40664.0
+VC++ 2012 x64 | Microsoft.VCRedist.2012.x64 | 11.0.61030.0
+VC++ 2012 x86 | Microsoft.VCRedist.2012.x86 | 11.0.61030.0
+VC++ 2010 x64 | Microsoft.VCRedist.2010.x64 | 10.0.40219
+VC++ 2010 x86 | Microsoft.VCRedist.2010.x86 | 10.0.40219
+VC++ 2008 x64 | Microsoft.VCRedist.2008.x64 | 9.0.30729.6161
+VC++ 2008 x86 | Microsoft.VCRedist.2008.x86 | 9.0.30729.6161
+VC++ 2005 x64 | Microsoft.VCRedist.2005.x64 | 8.0.61000
+VC++ 2005 x86 | Microsoft.VCRedist.2005.x86 | 8.0.61001
+Java 8 | Oracle.JavaRuntimeEnvironment | 8.0.5130.4
+Temurin JRE 8 | EclipseAdoptium.Temurin.8.JRE | 8.0.514.1
+Temurin JRE 11 | EclipseAdoptium.Temurin.11.JRE | 11.0.33.101
+Temurin JRE 17 | EclipseAdoptium.Temurin.17.JRE | 17.0.21.102
+Temurin JRE 21 | EclipseAdoptium.Temurin.21.JRE | 21.0.13.102
+Temurin JRE 25 | EclipseAdoptium.Temurin.25.JRE | 25.0.5.102
+Temurin JDK 8 | EclipseAdoptium.Temurin.8.JDK | 8.0.514.1
+Temurin JDK 11 | EclipseAdoptium.Temurin.11.JDK | 11.0.33.101
+Temurin JDK 17 | EclipseAdoptium.Temurin.17.JDK | 17.0.21.102
+Temurin JDK 21 | EclipseAdoptium.Temurin.21.JDK | 21.0.13.102
+Temurin JDK 25 | EclipseAdoptium.Temurin.25.JDK | 25.0.5.102
+Corretto JRE 8 | Amazon.Corretto.8.JRE | 1.8.0.514
+Corretto JRE 8 | Amazon.Corretto.8.JRE@x86 | 1.8.0.514
+Corretto JDK 8 | Amazon.Corretto.8.JDK | 1.8.0.514
+Corretto JDK 8 | Amazon.Corretto.8.JDK@x86 | 1.8.0.514
+Corretto JDK 11 | Amazon.Corretto.11.JDK | 11.0.33.1
+Corretto JDK 17 | Amazon.Corretto.17.JDK | 17.0.21.1
+Corretto JDK 21 | Amazon.Corretto.21.JDK | 21.0.13.1
+Corretto JDK 25 | Amazon.Corretto.25.JDK | 25.0.5.1

@@ -1,0 +1,252 @@
+# Application|relative executable paths: P machine, L local, A roaming, S software|extra uninstall names|Appx identity
+Google Chrome|P/Google/Chrome/Application/chrome.exe;L/Google/Chrome/Application/chrome.exe
+Brave|L/BraveSoftware/Brave-Browser/Application/brave.exe;P/BraveSoftware/Brave-Browser/Application/brave.exe|Brave Browser
+Firefox|P/Mozilla Firefox/firefox.exe;L/Mozilla Firefox/firefox.exe|Mozilla Firefox
+Yandex Browser|L/Yandex/YandexBrowser/Application/browser.exe;P/Yandex/YandexBrowser/Application/browser.exe|Yandex;Yandex Browser;Яндекс
+Opera|L/Programs/Opera/opera.exe;P/Opera/opera.exe
+Vivaldi|L/Vivaldi/Application/vivaldi.exe;P/Vivaldi/Application/vivaldi.exe
+Microsoft Edge|P/Microsoft/Edge/Application/msedge.exe
+Tor Browser|U/Desktop/Tor Browser/Browser/firefox.exe
+Mullvad Browser|L/Mullvad Browser/Browser/firefox.exe;L/Mullvad Browser/Release/mullvadbrowser.exe;S/Release/mullvadbrowser.exe
+Perplexity Comet|L/Perplexity/Comet/Application/comet.exe;L/Comet/Application/comet.exe|Comet
+Telegram|A/Telegram Desktop/Telegram.exe;P/Telegram Desktop/Telegram.exe|Telegram Desktop
+AyuGram|A/AyuGram Desktop/AyuGram.exe;S/ayugram/AyuGram.exe|AyuGram Desktop
+Discord|L/Discord/Update.exe;L/Discord/Discord.exe
+WhatsApp|L/WhatsApp/WhatsApp.exe||5319275A.WhatsAppDesktop
+Zoom|A/Zoom/bin/Zoom.exe;P/Zoom/bin/Zoom.exe|Zoom Workplace
+Slack|L/slack/slack.exe||91750D7E.Slack
+Signal|L/Programs/signal-desktop/Signal.exe
+Viber|L/Viber/Viber.exe
+Thunderbird|P/Mozilla Thunderbird/thunderbird.exe|Mozilla Thunderbird
+Microsoft Teams|||MSTeams
+Quattro App|P/Quattro VPN/quattro_vpn.exe|Quattro VPN
+Radmin VPN|P/Radmin VPN/RvRvpnGui.exe
+NekoBox|S/nekobox/nekobox.exe
+Proton VPN|P/Proton/VPN/ProtonVPN.Launcher.exe|ProtonVPN
+WireGuard|P/WireGuard/wireguard.exe
+7-Zip|P/7-Zip/7zFM.exe;P/7-Zip/7z.exe
+WinRAR|P/WinRAR/WinRAR.exe
+PeaZip|P/PeaZip/peazip.exe
+NanaZip|||40174MouriNaruto.NanaZip
+Everything|P/Everything/Everything.exe
+PowerToys|P/PowerToys/PowerToys.exe;L/PowerToys/PowerToys.exe|Microsoft PowerToys
+Revo Uninstaller|P/VS Revo Group/Revo Uninstaller/RevoUnin.exe;S/Revo Uninstaller/RevoUnin.exe
+WizTree|P/WizTree/WizTree64.exe;S/WizTree/WizTree64.exe
+Ventoy|S/ventoy-1.1.17/Ventoy2Disk.exe
+Windhawk|P/Windhawk/windhawk.exe;S/Windhawk/windhawk.exe
+TranslucentTB|||28017CharlesMilette.TranslucentTB
+Wintoys|||11413PtruceanBogdan.Wintoys
+FluentFlyout|||unchihugo.FluentFlyout
+frame-rust|S/frame-rust/frame-rust.exe
+BatteryHub|S/battery hub/BatteryHub.exe|Battery Hub
+WinRust|P/WinRust/WinRust.exe;L/Programs/WinRust/WinRust.exe
+VLC|P/VideoLAN/VLC/vlc.exe|VLC media player
+Spotify|A/Spotify/Spotify.exe||SpotifyAB.SpotifyMusic
+Yandex Music|L/Programs/YandexMusic/Яндекс Музыка.exe|Yandex Music
+iTunes|P/iTunes/iTunes.exe||AppleInc.iTunes
+AIMP|P/AIMP/AIMP.exe
+PotPlayer|P/DAUM/PotPlayer/PotPlayerMini64.exe
+Spotifast|S/spotifyrust/spotifast.exe;P/Spotifast/spotifast.exe;L/Programs/Spotifast/spotifast.exe
+Blender|P/Blender Foundation/Blender/blender.exe
+Figma|L/Figma/Figma.exe
+CapCut|L/CapCut/Apps/CapCut.exe
+OBS Studio|P/obs-studio/bin/64bit/obs64.exe
+ShareX|P/ShareX/ShareX.exe
+Lightshot|P/Skillbrains/lightshot/Lightshot.exe
+GIMP|P/GIMP 3/bin/gimp-3.0.exe;P/GIMP 2/bin/gimp-2.10.exe
+Paint.NET|P/paint.net/paintdotnet.exe
+Krita|P/Krita (x64)/bin/krita.exe
+LibreOffice|P/LibreOffice/program/soffice.exe
+ONLYOFFICE|P/ONLYOFFICE/DesktopEditors/DesktopEditors.exe|ONLYOFFICE Desktop Editors
+SumatraPDF|L/SumatraPDF/SumatraPDF.exe;P/SumatraPDF/SumatraPDF.exe
+Obsidian|L/Programs/Obsidian/Obsidian.exe
+Notion|L/Programs/Notion/Notion.exe
+GNU Octave|S/octave-11.3.0-w64/octave-launch.exe
+SMath Studio|S/SMathStudio/SMathStudio_Desktop.exe|SMathStudio
+Office LTSC||Microsoft Office LTSC
+Visio LTSC||Microsoft Visio LTSC
+Steam|P/Steam/steam.exe
+Epic Games|P/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesLauncher.exe|Epic Games Launcher
+Rockstar Games|P/Rockstar Games/Launcher/Launcher.exe|Rockstar Games Launcher
+Ubisoft Connect|P/Ubisoft/Ubisoft Game Launcher/UbisoftConnect.exe
+EA app|P/Electronic Arts/EA Desktop/EA Desktop/EADesktop.exe
+Roblox||Roblox Player
+CurseForge|L/Programs/CurseForge Windows/CurseForge.exe
+Hydra Launcher|S/hydra launcher/Hydra.exe|Hydra
+PS Accessories||PlayStation® Accessories
+Dota 2|P/Steam/steamapps/common/dota 2 beta/game/bin/win64/dota2.exe
+Fortnite|P/Epic Games/Fortnite/FortniteGame/Binaries/Win64/FortniteClient-Win64-Shipping.exe
+LDPlayer|C/LDPlayer/LDPlayer9/dnplayer.exe;C/LDPlayer/LDPlayer14/dnplayer.exe|LDPlayer 14;LDPlayer 9
+Majestic Launcher|L/MajesticLauncher/Majestic Launcher.exe;L/Programs/Majestic Launcher/Majestic Launcher.exe
+DS4Windows|S/DS4Windows/DS4Windows.exe
+ArchiveFix|S/ArchiveFix-for-GTA-main/ArchiveFix.exe
+ExLoader|S/exloader/ExLoader.exe
+Legacy Launcher||Legacy Launcher Stable
+Proxifier|P/Proxifier/Proxifier.exe;S/Proxifier/Proxifier.exe
+WinSCP|P/WinSCP/WinSCP.exe
+AnyDesk|P/AnyDesk/AnyDesk.exe
+RustDesk|P/RustDesk/rustdesk.exe;L/Programs/RustDesk/rustdesk.exe
+Sideloadly|S/sideloadly/sideloadly.exe
+Windows App|||MicrosoftCorporationII.WindowsApp
+qBittorrent|P/qBittorrent/qbittorrent.exe;S/qBittorrent/qbittorrent.exe
+OneDrive|L/Microsoft/OneDrive/OneDrive.exe;P/Microsoft OneDrive/OneDrive.exe|Microsoft OneDrive
+Google Drive|P/Google/Drive File Stream/launch.bat|Google Drive for desktop
+CrystalDiskInfo|P/CrystalDiskInfo/DiskInfo64.exe;S/CrystalDiskInfo/DiskInfo64.exe
+MSI Afterburner|P/MSI Afterburner/MSIAfterburner.exe;S/MSI Afterburner/MSIAfterburner.exe
+CPU-Z|P/CPUID/CPU-Z/cpuz.exe|CPUID CPU-Z
+FurMark 2|S/FurMark_win64/FurMark_GUI.exe|FurMark
+BlueScreenView|S/bluescreen/BlueScreenView.exe
+TestMem5|S/testmem5/TM5.exe
+ZenTimings|S/ZenTimings/ZenTimings.exe
+vibranceGUI|S/vibrance/vibranceGUI.exe
+NVIDIA App|P/NVIDIA Corporation/NVIDIA app/CEF/NVIDIA app.exe
+RK Keyboard|S/RK Keyboard Software/DeviceDriver.exe
+ATK HUB|P/ATK HUB/ATK HUB.exe
+VS Code|L/Programs/Microsoft VS Code/Code.exe;P/Microsoft VS Code/Code.exe|Microsoft Visual Studio Code
+Cursor|L/Programs/cursor/Cursor.exe;S/cursor/Cursor.exe
+Notepad++|P/Notepad++/notepad++.exe
+Git|P/Git/cmd/git.exe
+GitHub Desktop|L/GitHubDesktop/GitHubDesktop.exe
+Python 3.12|L/Programs/Python/Python312/python.exe;P/Python312/python.exe
+Python 3.15|L/Python/pythoncore-3.15-64/python.exe;L/Programs/Python/Python315/python.exe;P/Python315/python.exe
+MSYS2|C/msys64/msys2.exe
+Windows Terminal|||Microsoft.WindowsTerminal
+Docker Desktop|P/Docker/Docker/Docker Desktop.exe
+Claude|L/Claude/Claude.exe||Claude
+Codex|||OpenAI.Codex
+ChatGPT|||OpenAI.ChatGPT
+Ollama|L/Programs/Ollama/ollama.exe
+Microsoft Copilot|||Microsoft.Copilot
+WebView2||Microsoft Edge WebView2 Runtime;Среда выполнения Microsoft Edge WebView2 Runtime
+XNA 4||Microsoft XNA Framework Redistributable 4.0
+OpenAL|P/OpenAL/oalinst.exe
+PhysX||NVIDIA PhysX System Software
+ViGEmBus||ViGEm Bus Driver
+GameInput|P/Microsoft GameInput/x64/GameInputRedist.dll|Microsoft GameInput
+VSTO Runtime|P/Common Files/Microsoft Shared/VSTO/vstoee.dll|Microsoft Visual Studio 2010 Tools for Office Runtime
+DirectX|||Microsoft.DirectXRuntime
+Java 8||Java 8 Update
+Pidgin|P/Pidgin/pidgin.exe
+Trillian|P/Trillian/trillian.exe
+OpenVPN Connect|P/OpenVPN Connect/OpenVPNConnect.exe
+Cloudflare WARP|P/Cloudflare/Cloudflare WARP/Cloudflare WARP.exe|Cloudflare WARP
+Tailscale|P/Tailscale/tailscale-ipn.exe
+ZeroTier One|P/ZeroTier/One/zerotier-one_x64.exe|ZeroTier One
+Mullvad VPN|P/Mullvad VPN/Mullvad VPN.exe|Mullvad VPN
+Bandizip|P/Bandizip/Bandizip.exe
+AOMEI Backupper|P/AOMEI/AOMEI Backupper/Backupper.exe|AOMEI Backupper Standard
+AOMEI Partition|P/AOMEI/AOMEI Partition Assistant/PartAssist.exe|AOMEI Partition Assistant
+WinDirStat|P/WinDirStat/windirstat.exe
+FastCopy|P/FastCopy/FastCopy.exe
+ImgBurn|P/ImgBurn/ImgBurn.exe
+TeraCopy|P/TeraCopy/TeraCopy.exe
+CDBurnerXP|P/CDBurnerXP/cdbxpp.exe
+InfraRecorder|P/InfraRecorder/InfraRecorder.exe
+TreeSize Free|P/JAM Software/TreeSize Free/TreeSizeFree.exe|TreeSize Free
+balenaEtcher|P/balenaEtcher/balenaEtcher.exe;L/Programs/balenaEtcher/balenaEtcher.exe
+Rufus|S/Rufus/rufus.exe
+BleachBit|P/BleachBit/bleachbit.exe
+Total Commander|C/totalcmd/TOTALCMD64.EXE;P/totalcmd/TOTALCMD64.EXE;C/totalcmd/TOTALCMD.EXE
+WinMerge|P/WinMerge/WinMergeU.exe
+NVDA|P/NVDA/nvda.exe
+Launchy|P/Launchy/Launchy.exe
+Glary Utilities|P/Glary Utilities/Integrator.exe;P/Glary Utilities 5/Integrator.exe
+Open-Shell|P/Open-Shell/StartMenu.exe|Open-Shell Menu
+CCleaner|P/CCleaner/CCleaner64.exe;P/CCleaner/CCleaner.exe
+VirtualBox|P/Oracle/VirtualBox/VirtualBox.exe|Oracle VirtualBox;Oracle VM VirtualBox
+K-Lite Standard|P/K-Lite Codec Pack/MPC-HC64/mpc-hc64.exe|K-Lite Codec Pack Standard
+FFmpeg|C/ffmpeg/bin/ffmpeg.exe;P/ffmpeg/bin/ffmpeg.exe
+yt-dlp|L/Microsoft/WinGet/Links/yt-dlp.exe
+HandBrake|P/HandBrake/HandBrake.exe
+Audacity|P/Audacity/Audacity.exe
+foobar2000|P/foobar2000/foobar2000.exe
+mpv.net|P/mpv.net/mpvnet.exe;L/Programs/mpv.net/mpvnet.exe
+Winamp|P/Winamp/winamp.exe
+MusicBee|P/MusicBee/MusicBee.exe||StevenMayall.MusicBee
+CCCP|P/Combined Community Codec Pack/Settings.exe|Combined Community Codec Pack
+LAV Filters|P/LAV Filters/LAVVideo.ax
+MediaMonkey|P/MediaMonkey/MediaMonkey.exe;P/MediaMonkey 5/MediaMonkey.exe
+Inkscape|P/Inkscape/bin/inkscape.exe;P/Inkscape/inkscape.exe
+IrfanView|P/IrfanView/i_view64.exe;P/IrfanView/i_view32.exe
+Kdenlive|P/kdenlive/bin/kdenlive.exe;L/kdenlive/bin/kdenlive.exe
+XnView MP|P/XnViewMP/xnviewmp.exe|XnView MP;XnViewMP
+FastStone Viewer|P/FastStone Image Viewer/FSViewer.exe|FastStone Image Viewer
+Shotcut|P/Shotcut/shotcut.exe
+Greenshot|P/Greenshot/Greenshot.exe
+Microsoft 365||Microsoft 365 Apps;Microsoft 365 -;Microsoft 365 для предприятий
+Acrobat Reader|P/Adobe/Acrobat Reader DC/Reader/AcroRd32.exe|Adobe Acrobat Reader;Adobe Acrobat Reader DC
+GeoGebra|L/GeoGebra_6/GeoGebra.exe|GeoGebra Classic;GeoGebra Calculator Suite
+Foxit Reader|P/Foxit Software/Foxit PDF Reader/FoxitPDFReader.exe;P/Foxit Software/Foxit Reader/FoxitReader.exe|Foxit PDF Reader
+Okular|P/Okular/bin/okular.exe
+Evernote|L/Programs/Evernote/Evernote.exe;P/Evernote/Evernote/Evernote.exe
+Google Earth Pro|P/Google/Google Earth Pro/client/googleearth.exe
+Grammarly|L/Grammarly/DesktopIntegrations/Grammarly.Desktop.exe|Grammarly for Windows
+PDF-XChange Editor|P/Tracker Software/PDF Editor/PDFXEdit.exe
+CutePDF Writer|P/Acro Software/CutePDF Writer/CPWSave.exe
+PDF24 Creator|P/PDF24/pdf24-Launcher.exe
+Ghostscript||GPL Ghostscript
+OpenOffice|P/OpenOffice 4/program/soffice.exe|Apache OpenOffice
+draw.io|P/draw.io/draw.io.exe;L/Programs/draw.io/draw.io.exe
+MiKTeX|P/MiKTeX/miktex/bin/x64/miktex-console.exe;L/Programs/MiKTeX/miktex/bin/x64/miktex-console.exe
+GOG Galaxy|P/GOG Galaxy/GalaxyClient.exe|GOG GALAXY
+Roblox Studio|L/Roblox/Versions/RobloxStudioLauncherBeta.exe|Roblox Studio for
+Soundpad|P/Steam/steamapps/common/Soundpad/Soundpad.exe;P/Soundpad/Soundpad.exe
+OpenIV|L/New Technology Studio/Apps/OpenIV/OpenIV.exe
+TeamViewer|P/TeamViewer/TeamViewer.exe
+PuTTY|P/PuTTY/putty.exe
+Wireshark|P/Wireshark/Wireshark.exe
+TightVNC|P/TightVNC/tvnviewer.exe;P/TightVNC/tvnserver.exe
+UltraVNC|P/uvnc bvba/UltraVNC/vncviewer.exe;P/UltraVNC/vncviewer.exe
+Advanced IP Scanner|P/Advanced IP Scanner/advanced_ip_scanner.exe
+Parsec|P/Parsec/parsecd.exe
+FileZilla Client|P/FileZilla FTP Client/filezilla.exe
+Cyberduck|P/Cyberduck/Cyberduck.exe
+Yandex Disk|L/Yandex/YandexDisk/YandexDisk.exe;L/Yandex/YandexDisk3/YandexDisk3.exe|Яндекс.Диск;Yandex.Disk
+Dropbox|P/Dropbox/Client/Dropbox.exe;L/Dropbox/Client/Dropbox.exe
+MEGA|L/MEGAsync/MEGAsync.exe;P/MEGAsync/MEGAsync.exe|MEGAsync
+Proton Drive|P/Proton/Drive/ProtonDrive.exe;L/Programs/Proton/Drive/ProtonDrive.exe
+iCloud|P/Common Files/Apple/Internet Services/iCloud.exe||AppleInc.iCloud
+Syncthing|L/Programs/Syncthing/syncthing.exe;P/Syncthing/syncthing.exe
+Transmission|P/Transmission/transmission-qt.exe
+JDownloader|L/JDownloader v2/JDownloader2.exe;P/JDownloader 2/JDownloader2.exe|JDownloader 2
+Free Download Manager|P/FreeDownloadManager.ORG/Free Download Manager/fdm.exe
+SugarSync|P/SugarSync/SugarSync.exe
+CrystalDiskMark|P/CrystalDiskMark8/DiskMark64.exe;P/CrystalDiskMark9/DiskMark64.exe
+GPU-Z|P/GPU-Z/GPU-Z.exe;P/TechPowerUp GPU-Z/GPU-Z.exe|TechPowerUp GPU-Z
+HWiNFO|P/HWiNFO64/HWiNFO64.EXE|HWiNFO64
+OCCT|P/Steam/steamapps/common/OCCT/OCCT.exe
+Core Temp|P/Core Temp/Core Temp.exe
+HWMonitor|P/CPUID/HWMonitor/HWMonitor.exe|CPUID HWMonitor
+Fan Control|P/FanControl/FanControl.exe;S/FanControl/FanControl.exe|FanControl
+uv|U/.local/bin/uv.exe
+Deno|U/.deno/bin/deno.exe
+Rustup|U/.cargo/bin/rustup.exe|Rustup
+Sublime Text|P/Sublime Text/sublime_text.exe;P/Sublime Text 3/sublime_text.exe
+Visual Studio 2022|P/Microsoft Visual Studio/2022/Community/Common7/IDE/devenv.exe;P/Microsoft Visual Studio/2022/Professional/Common7/IDE/devenv.exe;P/Microsoft Visual Studio/2022/Enterprise/Common7/IDE/devenv.exe|Visual Studio Community 2022;Visual Studio Professional 2022;Visual Studio Enterprise 2022
+Arduino IDE 2|P/Arduino IDE/Arduino IDE.exe;L/Programs/Arduino IDE/Arduino IDE.exe|Arduino IDE
+Unity Hub|P/Unity Hub/Unity Hub.exe
+Python 2.7|C/Python27/python.exe
+Python 3.15 x86|L/Programs/Python/Python315-32/python.exe;L/Python/pythoncore-3.15-32/python.exe
+Codex CLI|A/npm/codex.cmd;U/.local/bin/codex.exe
+Claude Code|U/.local/bin/claude.exe;A/npm/claude.cmd
+Cherry Studio|L/Programs/Cherry Studio/Cherry Studio.exe;P/Cherry Studio/Cherry Studio.exe
+Antigravity|L/Programs/Antigravity/Antigravity.exe
+OpenCode|L/Programs/OpenCode/OpenCode.exe
+LM Studio|L/Programs/LM Studio/LM Studio.exe
+Bitwarden|L/Programs/Bitwarden/Bitwarden.exe;P/Bitwarden/Bitwarden.exe
+KeePassXC|P/KeePassXC/KeePassXC.exe
+1Password|L/1Password/app/8/1Password.exe;P/1Password/app/8/1Password.exe
+Malwarebytes|P/Malwarebytes/Anti-Malware/mbam.exe
+VeraCrypt|P/VeraCrypt/VeraCrypt.exe
+Cryptomator|P/Cryptomator/Cryptomator.exe
+Avast Free|P/Avast Software/Avast/AvastUI.exe|Avast Free Antivirus
+AVG AntiVirus Free|P/AVG/Antivirus/AVGUI.exe|AVG AntiVirus FREE
+Spybot 2|P/Spybot - Search & Destroy 2/SDWelcome.exe|Spybot - Search & Destroy
+Avira Free|P/Avira/Antivirus/avcenter.exe|Avira Security
+SUPERAntiSpyware|P/SUPERAntiSpyware/SUPERAntiSpyware.exe
+KeePass 2|P/KeePass Password Safe 2/KeePass.exe|KeePass Password Safe 2
+Bambu Studio|P/Bambu Studio/bambu-studio.exe
+FreeCAD|P/FreeCAD 1.0/bin/FreeCAD.exe;P/FreeCAD 1.1/bin/FreeCAD.exe
+PrusaSlicer|P/Prusa3D/PrusaSlicer/prusa-slicer.exe
+OrcaSlicer|P/OrcaSlicer/orca-slicer.exe
+.NET Framework 3.5|W/Microsoft.NET/Framework/v3.5/Microsoft.Build.Engine.dll
