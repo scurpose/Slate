@@ -1,7 +1,14 @@
 """Generate the searchable GitHub catalog from the same data as the Windows app."""
 
+import re
 from collections import defaultdict
 from pathlib import Path
+
+
+def category_link(title):
+    # GitHub removes punctuation before changing spaces to dashes.
+    anchor = re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-")
+    return f"[{title}](#{anchor})"
 
 
 def source_label(package):
@@ -45,6 +52,8 @@ out = [
     "",
     "WinGet and Microsoft Store entries use the install queue. Files require a manual launch or extraction. "
     "Website entries open a setup or licensing page. Availability can vary by region and Windows version.",
+    "",
+    " · ".join(category_link(title) for title in groups),
     "",
 ]
 for title, entries in groups.items():

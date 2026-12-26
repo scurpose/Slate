@@ -6,6 +6,8 @@
 
 WinGet and Microsoft Store entries use the install queue. Files require a manual launch or extraction. Website entries open a setup or licensing page. Availability can vary by region and Windows version.
 
+[Browsers](#browsers) · [Messaging](#messaging) · [VPN](#vpn) · [Archives & disks](#archives--disks) · [System](#system) · [Media](#media) · [Graphics & video](#graphics--video) · [Office & study](#office--study) · [Games](#games) · [Network](#network) · [Files & cloud](#files--cloud) · [Diagnostics](#diagnostics) · [Development](#development) · [AI](#ai) · [Security](#security) · [3D printing](#3d-printing) · [Components](#components) · [.NET](#net) · [Visual C++](#visual-c) · [Java](#java)
+
 ## Browsers
 
 | App | Purpose | Source |
