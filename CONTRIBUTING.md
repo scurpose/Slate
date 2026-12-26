@@ -12,7 +12,7 @@ Use PowerShell with a MinGW-w64 UCRT64 toolchain. Both `g++` and `windres` must 
 | `.\build.ps1 -Stage` | Compile into `build` without replacing the local release file. |
 | `.\check.ps1` | After building, run the hidden UI tests with a mock installer and sample inventory. |
 | `.\build.ps1 -Stage -Test` | Check package metadata and download sample archives without installing them. Requires internet and WinGet. |
-| `python catalog_docs.py` | Regenerate the public app list from the catalog. |
+| `python catalog_docs.py` | Regenerate the GitHub app list, the website catalog and its icons. |
 
 ## Add a catalog entry
 
@@ -37,6 +37,14 @@ The fields are the display name, source, short English description and icon file
 3. If necessary, add executable paths, registry display names or an AppX identity in `detection.txt`. Verify the match against the main product and any similarly named components.
 4. Add Russian translations under `locales/ru.inc` when the name or description is new. Keep the English name as the lookup key.
 5. Update the catalog counts and tests, regenerate [the catalog](docs/CATALOG.md), then build and run the checks above.
+
+## Preview the website
+
+GitHub Pages serves `docs/` from the `main` branch. Run `python catalog_docs.py` after editing the catalog, estimates or app icons. The generator skips local folder entries. Commit the generated files with your changes.
+
+Run `python -m http.server 8000 --bind 127.0.0.1 --directory docs` from the repository root, then open [the local site](http://127.0.0.1:8000/). Check search, category filters and the downloaded list. Open the list in Slate with **Ctrl+O** and verify the selection before installing anything.
+
+For a new release, update the version and catalog totals in `docs/index.html`. The download button follows the latest release as long as the Windows asset is named `Slate.exe`.
 
 ## Repository layout
 

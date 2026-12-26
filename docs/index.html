@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0a0c0d" />
+    <meta
+      name="description"
+      content="Download Slate, a portable Windows 10 and 11 app installer. Pick from 300+ apps and runtimes, save a list and install in batches with WinGet."
+    />
+    <title>Slate · Batch app installer for Windows 10 and 11</title>
+    <meta property="og:title" content="Slate · Install Windows apps in one batch" />
+    <meta
+      property="og:description"
+      content="Pick from 300+ apps and runtimes. Download one portable EXE for Windows 10 and 11."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Slate" />
+    <meta property="og:url" content="https://scurpose.github.io/Slate/" />
+    <link rel="canonical" href="https://scurpose.github.io/Slate/" />
+    <meta property="og:image" content="https://scurpose.github.io/Slate/images/slate-social.png" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+    <meta
+      property="og:image:alt"
+      content="Slate for Windows with a selection of apps ready for batch installation"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Slate · Batch app installer for Windows" />
+    <meta
+      name="twitter:description"
+      content="Choose from 300+ apps and runtimes and save your list for a fresh Windows setup."
+    />
+    <meta name="twitter:image" content="https://scurpose.github.io/Slate/images/slate-social.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Slate",
+        "url": "https://scurpose.github.io/Slate/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows 10, Windows 11 (x64)",
+        "description": "A portable Windows app installer for selecting apps, checking disk estimates and running a batch with WinGet.",
+        "downloadUrl": "https://github.com/scurpose/Slate/releases/latest/download/Slate.exe",
+        "softwareVersion": "3.0.1",
+        "screenshot": "https://scurpose.github.io/Slate/images/catalog.png",
+        "inLanguage": ["en", "ru"],
+        "author": { "@type": "Person", "name": "scurpose", "url": "https://github.com/scurpose" }
+      }
+    </script>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 110 110'%3E%3Crect width='110' height='110' rx='25' fill='%230a0c0d'/%3E%3Cpath fill='%2381e5bd' transform='translate(11,27) scale(.9)' d='M0 62 24 0h18L18 62zm28 0L52 0h18L46 62zm28 0L80 0h18L74 62z'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="modulepreload" href="catalog.js" />
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <symbol id="mark" viewBox="0 0 98 62">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M0 62 24 0h18L18 62zm28 0L52 0h18L46 62zm28 0L80 0h18L74 62z"
+        />
+      </symbol>
+      <symbol id="down" viewBox="0 0 24 24">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
+      </symbol>
+      <symbol id="windows" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"
+        />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" /></symbol>
+      <symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" /></symbol>
+      <symbol id="search" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="7" />
+        <path d="m16 16 5 5" />
+      </symbol>
+      <symbol id="tick" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7" stroke-width="2.6" /></symbol>
+      <symbol id="zoom" viewBox="0 0 24 24"><path d="M15 4h5v5m0-5-6 6M9 20H4v-5m0 5 6-6" /></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6" /></symbol>
+      <symbol id="list" viewBox="0 0 24 24">
+        <path d="m2 6 2 2 4-4m-6 9 2 2 4-4m-6 9 2 2 4-4M12 6h9m-9 7h9m-9 7h9" />
+      </symbol>
+    </svg>
+    <a href="#apps" class="skip">Skip to the app catalog</a>
+    <div class="intro" id="top">
+      <header class="wrap">
+        <a class="logo" href="#top" aria-label="Slate home"
+          ><svg aria-hidden="true"><use href="#mark" /></svg>Slate</a
+        >
+        <a class="version" href="https://github.com/scurpose/Slate/releases/latest">v3.0.1</a>
+        <nav aria-label="Main">
+          <a href="#apps">App catalog</a><a href="#faq">FAQ</a
+          ><a class="github" href="https://github.com/scurpose/Slate"
+            >GitHub <svg aria-hidden="true"><use href="#out" /></svg
+          ></a>
+        </nav>
+      </header>
+      <main class="wrap hero">
+        <div class="pitch">
+          <div class="platform">
+            <svg aria-hidden="true"><use href="#windows" /></svg> Windows 10 &amp; 11 <span>·</span> x64
+          </div>
+          <h1>Install your apps<br /><em>in one batch.</em></h1>
+          <p>
+            Setting up Windows again? Pick the apps you need, check disk space and let WinGet install
+            them. Save your list for the next PC.
+          </p>
+          <div class="actions">
+            <a
+              class="primary"
+              href="https://github.com/scurpose/Slate/releases/latest/download/Slate.exe"
+              ><svg aria-hidden="true"><use href="#down" /></svg>Download Slate.exe</a
+            ><a class="more" href="#apps"
+              >Pick apps <svg aria-hidden="true"><use href="#arrow" /></svg
+            ></a>
+          </div>
+          <div class="fine">
+            Portable EXE <span>·</span> English &amp; Russian <span>·</span>
+            <a href="https://github.com/scurpose/Slate/releases/latest">SHA-256</a>
+          </div>
+        </div>
+        <figure id="showcase">
+          <button id="zoomButton" type="button" aria-label="Enlarge the screenshot">
+            <img
+              id="shot"
+              width="1180"
+              height="808"
+              fetchpriority="high"
+              src="images/catalog.png"
+              alt="Slate app catalog with Firefox, Telegram and Discord selected"
+            /><span
+              ><svg aria-hidden="true"><use href="#zoom" /></svg
+            ></span>
+          </button>
+          <figcaption aria-label="Screenshots" role="group">
+            <button type="button" data-shot="catalog" aria-pressed="true">Catalog</button>
+            <button type="button" data-shot="selection" aria-pressed="false">Selected</button>
+            <button type="button" data-shot="runtimes" aria-pressed="false">Runtimes</button>
+            <button type="button" data-shot="on-pc" aria-pressed="false">On this PC</button>
+          </figcaption>
+        </figure>
+      </main>
+    </div>
+    <section class="wrap builder" id="apps" aria-labelledby="appHeading">
+      <div class="sectionTitle">
+        <h2 id="appHeading">Build your app list</h2>
+        <span id="totals">318 entries <i>·</i> 20 categories</span>
+      </div>
+      <p>
+        Check the apps you want, save <strong>Slate.txt</strong> and open it in Slate with
+        <kbd>Ctrl</kbd> + <kbd>O</kbd>. Review the list before installing.
+      </p>
+      <p id="fallback">
+        <a href="https://github.com/scurpose/Slate/blob/main/docs/CATALOG.md"
+          >Browse the full catalog on GitHub</a
+        >. Enable JavaScript to build an app list here.
+      </p>
+      <div id="widgets" hidden>
+        <div class="filters">
+          <label class="searchBox"
+            ><svg aria-hidden="true"><use href="#search" /></svg
+            ><input
+              type="search"
+              id="query"
+              aria-label="Search apps and runtimes"
+              placeholder="Search apps and runtimes"
+              autocomplete="off"
+          /></label>
+          <select id="category" aria-label="Category">
+            <option value="">All categories</option>
+          </select>
+          <button id="selected" aria-pressed="false" type="button">
+            <svg aria-hidden="true"><use href="#list" /></svg>Selected <span id="count">0</span>
+          </button>
+        </div>
+        <div id="grid"></div>
+        <div id="empty" hidden>
+          <strong id="noRows"></strong><button type="button" id="reset">Show all apps</button>
+        </div>
+        <div class="summary">
+          <span id="shown" role="status"></span><button type="button" id="moreApps">Show more</button>
+        </div>
+        <div class="tray" id="tray" hidden>
+          <div><strong id="status" aria-live="polite"></strong><small id="space"></small></div>
+          <button type="button" id="clear">Clear</button>
+          <button type="button" class="primary" id="save">
+            <svg aria-hidden="true"><use href="#down" /></svg>Save list
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="wrap details" id="faq" aria-labelledby="faqHeading">
+      <div>
+        <h2 id="faqHeading">Before you install</h2>
+        <p>
+          <a href="https://github.com/scurpose/Slate/releases/latest"
+            >Release notes <svg aria-hidden="true"><use href="#out" /></svg
+          ></a>
+        </p>
+      </div>
+      <div>
+        <details>
+          <summary>What do I need on a fresh PC?</summary>
+          <p>
+            Run Slate.exe on Windows 10 or 11 x64 with internet access. The portable app needs no
+            separate .NET or Visual C++ setup. If WinGet is missing, Slate tries to set it up in the
+            background. Some installations require administrator approval. Organization policies may
+            restrict WinGet.
+          </p>
+        </details>
+        <details>
+          <summary>Does every entry install automatically?</summary>
+          <p>
+            WinGet and Microsoft Store handle <span id="packageTotal">285</span> packages. Slate
+            downloads <span id="fileTotal">10</span> files for you to run or extract. The remaining
+            <span id="webTotal">23</span> entries open websites for manual setup. Look for the source on
+            each card. Separate versions and architectures count as individual entries.
+          </p>
+        </details>
+        <details>
+          <summary>Can I install game runtimes?</summary>
+          <p>
+            Open Runtimes in Slate for DirectX, Visual C++, .NET Framework, .NET Desktop and ASP.NET
+            Core. Review the individual packages in Selected. Choose older versions only if a game or
+            app needs them.
+          </p>
+        </details>
+        <details>
+          <summary>What happens to my list?</summary>
+          <p>
+            The page keeps your selection in memory. Save Slate.txt before you reload or close this tab.
+            Open the file in Slate with Ctrl + O. Slate skips recognized apps already on the PC. Click
+            Install in Selected when you are ready. You can also save a list from the app with Ctrl + S.
+          </p>
+        </details>
+        <details>
+          <summary>How do I check the download?</summary>
+          <p>
+            Slate.exe is unsigned. Download it from the
+            <a href="https://github.com/scurpose/Slate/releases/latest">GitHub release</a> and compare
+            the SHA-256 with the value there. In PowerShell, run
+            <code>Get-FileHash .\Slate.exe -Algorithm SHA256</code> from the download folder.
+          </p>
+        </details>
+      </div>
+    </section>
+    <footer class="wrap">
+      <a class="logo" href="#top"
+        ><svg aria-hidden="true"><use href="#mark" /></svg>Slate</a
+      ><small>by scurpose</small>
+      <nav aria-label="Help">
+        <a href="https://github.com/scurpose/Slate/issues/new?template=app-request.yml"
+          >Request an app</a
+        ><a href="https://github.com/scurpose/Slate/issues/new?template=bug-report.yml">Report a bug</a
+        ><a href="https://github.com/scurpose/Slate/blob/main/docs/NOTICES.md">Credits</a>
+      </nav>
+    </footer>
+    <dialog id="viewer" aria-label="Screenshot">
+      <button type="button" id="closeViewer" aria-label="Close screenshot">
+        <svg aria-hidden="true"><use href="#close" /></svg></button
+      ><img alt="" id="largeShot" />
+    </dialog>
+  </body>
+</html>
