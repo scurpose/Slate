@@ -1,0 +1,35 @@
+name: Publish Slate 3.0.2
+on:
+  push:
+    branches: [verify-302]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 2ddf24d9a4c3adda7d5863b3f8c853b10fc8da0c
+          persist-credentials: false
+      - name: Build and test Windows x64
+        shell: pwsh
+        run: |
+          $env:PATH = "C:\msys64\ucrt64\bin;$env:PATH"
+          ./build.ps1
+          ./check.ps1
+          if ((Get-Item dist/Slate.exe).VersionInfo.ProductVersion -ne '3.0.2') {throw 'Wrong version'}
+      - name: Publish verified draft
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $api = 'repos/scurpose/Slate/releases/505124509'
+          $draft = gh api $api | ConvertFrom-Json
+          if (!$draft.draft -or $draft.tag_name -ne 'v3.0.2' -or $draft.target_commitish -ne (git rev-parse HEAD)) {throw 'Unexpected release'}
+          gh release upload v3.0.2 dist/Slate.exe
+          if ($LASTEXITCODE) {throw 'Upload failed'}
+          $asset = (gh api $api | ConvertFrom-Json).assets | Where-Object name -eq 'Slate.exe'
+          if ($asset.digest -ne "sha256:$((Get-FileHash dist/Slate.exe).Hash)") {throw 'Checksum mismatch'}
+          gh release edit v3.0.2 --draft=false --latest
