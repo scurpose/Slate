@@ -81,6 +81,7 @@ export const data = [
   {"name": "yt-dlp FFmpeg", "id": "yt-dlp.FFmpeg", "info": "Build for yt-dlp", "category": "Media", "icon": "ffmpeg.org.png", "mb": 255, "top": false},
   {"name": "HandBrake", "id": "HandBrake.HandBrake", "info": "Video converter", "category": "Media", "icon": "handbrake.fr.png", "mb": 150, "top": false},
   {"name": "Audacity", "id": "Audacity.Audacity", "info": "Audio editor", "category": "Media", "icon": "audacityteam.org.png", "mb": 150, "top": true},
+  {"name": "Klakk", "id": "Klakk.Klakk", "info": "Keyboard sounds · 3-day trial", "category": "Media", "icon": "tryklakk.com.png", "mb": 300, "top": false},
   {"name": "Spotifast", "id": "gh:crmne/spotifast/*-x86_64-pc-windows-msvc.msi", "info": "Spotify client", "category": "Media", "icon": "spotifast.png", "mb": 15, "top": false},
   {"name": "foobar2000", "id": "PeterPawlowski.foobar2000", "info": "Audio player", "category": "Media", "icon": "foobar2000.org.png", "mb": 60, "top": false},
   {"name": "mpv.net", "id": "mpv.net", "info": "Video player", "category": "Media", "icon": "mpv.io.png", "mb": 125, "top": false},

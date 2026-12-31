@@ -85,6 +85,7 @@ yt-dlp|yt-dlp.yt-dlp|Video downloads|yt-dlp
 yt-dlp FFmpeg|yt-dlp.FFmpeg|Build for yt-dlp|ffmpeg.org
 HandBrake|HandBrake.HandBrake|Video converter|handbrake.fr
 *Audacity|Audacity.Audacity|Audio editor|audacityteam.org
+Klakk|Klakk.Klakk|Keyboard sounds · 3-day trial|tryklakk.com
 Spotifast|gh:crmne/spotifast/*-x86_64-pc-windows-msvc.msi|Spotify client|spotifast
 foobar2000|PeterPawlowski.foobar2000|Audio player|foobar2000.org
 mpv.net|mpv.net|Video player|mpv.io

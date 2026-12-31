@@ -115,7 +115,7 @@ bool plainPath(const fs::path &root, const fs::path &path) {
     if (rel.empty() || rel.is_absolute())
         return false;
     fs::path parent = root;
-    for (auto &piece : rel) {
+    for (const auto &piece : rel) {
         if (piece == L"." || piece == L"..")
             return false;
         parent /= piece;

@@ -159,6 +159,7 @@ FFmpeg|C/ffmpeg/bin/ffmpeg.exe;P/ffmpeg/bin/ffmpeg.exe
 yt-dlp|L/Microsoft/WinGet/Links/yt-dlp.exe
 HandBrake|P/HandBrake/HandBrake.exe
 Audacity|P/Audacity/Audacity.exe
+Klakk|L/Programs/Klakk/Klakk.exe
 foobar2000|P/foobar2000/foobar2000.exe
 mpv.net|P/mpv.net/mpvnet.exe;L/Programs/mpv.net/mpvnet.exe
 Winamp|P/Winamp/winamp.exe

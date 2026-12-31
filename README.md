@@ -35,11 +35,11 @@
 
 ## What's in the catalog?
 
-Choose from **318 entries across 20 categories**, including Chrome, Firefox, Discord, 7-Zip, VLC, OBS Studio, Steam, Git and VS Code. Separate runtime versions and architectures count as individual entries.
+Choose from **319 entries across 20 categories**, including Chrome, Firefox, Discord, 7-Zip, VLC, OBS Studio, Steam, Git and VS Code. Separate runtime versions and architectures count as individual entries.
 
 | Source | Entries | What happens after you confirm |
 | --- | ---: | --- |
-| WinGet and Microsoft Store | 285 | Slate queues the installers. Windows or the publisher may ask for approval. |
+| WinGet and Microsoft Store | 286 | Slate queues the installers. Windows or the publisher may ask for approval. |
 | GitHub releases and direct downloads | 10 | Slate saves the file in `Downloads\Slate`. Open the folder to run or extract it. |
 | Websites | 23 | Slate opens the relevant page for manual setup, licensing or device selection. |
 

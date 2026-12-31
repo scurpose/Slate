@@ -1,6 +1,6 @@
 # Slate app catalog
 
-**318 entries in 20 categories.** Use your browser’s Find command to look up an app. Separate runtime versions and architectures have their own rows.
+**319 entries in 20 categories.** Use your browser’s Find command to look up an app. Separate runtime versions and architectures have their own rows.
 
 [Download Slate.exe](https://github.com/scurpose/Slate/releases/latest/download/Slate.exe) · [Build an app list online](https://scurpose.github.io/Slate/#apps) · [How to install](../README.md#set-up-a-fresh-pc) · [Request an app](https://github.com/scurpose/Slate/issues/new?template=app-request.yml)
 
@@ -118,6 +118,7 @@ WinGet and Microsoft Store entries use the install queue. Files require a manual
 | yt-dlp FFmpeg | Build for yt-dlp | WinGet · `yt-dlp.FFmpeg` |
 | HandBrake | Video converter | WinGet · `HandBrake.HandBrake` |
 | Audacity | Audio editor | WinGet · `Audacity.Audacity` |
+| Klakk | Keyboard sounds · 3-day trial | WinGet · `Klakk.Klakk` |
 | Spotifast | Spotify client | [GitHub release](https://github.com/crmne/spotifast/releases/latest) |
 | foobar2000 | Audio player | WinGet · `PeterPawlowski.foobar2000` |
 | mpv.net | Video player | WinGet · `mpv.net` |

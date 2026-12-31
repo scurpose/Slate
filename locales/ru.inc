@@ -59,6 +59,7 @@
     {L"Archives & disks", L"Архивы и диски"},
     {L"Audio and video filters", L"Аудио- и видеодекодеры"},
     {L"Audio editor", L"Редактор аудио"},
+    {L"Keyboard sounds · 3-day trial", L"Звуки клавиш · 3 дня бесплатно"},
     {L"Audio player", L"Аудиоплеер"},
     {L"Back", L"Назад"},
     {L"Bambu Lab slicer", L"Слайсер Bambu Lab"},
