@@ -79,6 +79,7 @@ yt-dlp.yt-dlp|23
 yt-dlp.FFmpeg|255
 HandBrake.HandBrake|150
 Audacity.Audacity|150
+Klakk.Klakk|300
 gh:crmne/spotifast/*-x86_64-pc-windows-msvc.msi|15
 PeterPawlowski.foobar2000|60
 mpv.net|125

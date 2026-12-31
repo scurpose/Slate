@@ -19,7 +19,7 @@
         return b.Save((base / (name + L".png")).c_str(), &png, nullptr) == Ok;
     };
 
-    if (bad || items.size() != 321 || estimates.size() != 321 || cats.size() != 23)
+    if (bad || items.size() != 322 || estimates.size() != 322 || cats.size() != 23)
         return 2;
     if (appVersion.empty() || count(appVersion.begin(), appVersion.end(), L'.') != 2)
         return 50;
@@ -83,7 +83,7 @@
     if (!state[index(L"VC++ 2015+ x86")].installed || !state[index(L"VC++ 2015+ x64")].installed)
         return 10;
     // Use actual controls and sample selections for the public screenshots.
-    if (russian || catalogCount() != 318 || !resource(17).empty())
+    if (russian || catalogCount() != 319 || index(L"Klakk") < 0 || !resource(17).empty())
         return 53;
     for (const auto &a : items) {
         if (a.desc.empty() || a.name.empty())

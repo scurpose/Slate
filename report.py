@@ -3,8 +3,8 @@ import json,collections
 rows=[s.split('|') for s in Path('catalog.txt').read_text(encoding='utf-8-sig').splitlines() if '|' in s]
 result={e[0]:e for e in map(json.loads,Path('build/packages.jsonl').read_text(encoding='utf8').splitlines())}
 packages=[r for r in rows if ':' not in r[1] or r[1].startswith('store:')]
-assert len(rows)==len(set(r[1] for r in rows))==321
-assert len(packages)==285
+assert len(rows)==len(set(r[1] for r in rows))==322
+assert len(packages)==286
 assert all(result[r[1]][1]==0 for r in packages)
 assert all(not any('No applicable installer' in x for x in result[r[1]][3]) for r in packages)
 from datetime import date
